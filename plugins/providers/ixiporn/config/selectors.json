@@ -1,0 +1,8 @@
+{
+  "item": "div.video-block, .video-block, article",
+  "title": "span.title, a.infos, h2 a, a[title]",
+  "thumbnail": "img.video-img, img",
+  "thumbnail_attr": "data-src",
+  "detail_url": "a.thumb, a.infos, a",
+  "duration": ".duration"
+}

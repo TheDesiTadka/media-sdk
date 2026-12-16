@@ -1,0 +1,8 @@
+{
+  "item": "div.item, div.video-card, div.thumb",
+  "title": "a.title, [title], img[alt], a",
+  "thumbnail": "img[data-src], img[src], img",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "a[href*='/videos/'], a[href*='/models/'], a",
+  "duration": ".duration"
+}

@@ -1,0 +1,8 @@
+{
+  "item": "article.post, article.thumb-block, article.video-preview-item, article, div.item",
+  "title": "a[title], h2.entry-title a, h2 a, a.title, a",
+  "thumbnail": "img.video-main-thumb, img",
+  "thumbnail_attr": "src",
+  "detail_url": "a[href*='/video/id='], a[href*='/video/'], a[href*='pornmz.com/video/'], a",
+  "duration": ".duration"
+}

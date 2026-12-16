@@ -1,0 +1,16 @@
+{
+  "primary_domain": "aagmaal.com",
+  "mirror_domains": [
+    "aagmaal.bz",
+    "cine350.com",
+    "govmaal.com",
+    "kaamuu.cfd",
+    "kaamuu.com",
+    "kambihub.com",
+    "sohot.cyou",
+    "webmaal.bz",
+    "webmaal.info",
+    "www.aagmaal.help"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1106-L1160"
+}

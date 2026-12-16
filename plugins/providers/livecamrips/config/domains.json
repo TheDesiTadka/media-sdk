@@ -1,0 +1,7 @@
+{
+  "primary_domain": "livecamrips.to",
+  "mirror_domains": [
+    "www.livecamrips.to"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3308-L3350"
+}

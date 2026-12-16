@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "article.thumb-block, article.video-preview-item, article",
+    "title": "a[title], h2.entry-title a, h2 a",
+    "url": "a.video-preview-link, a[href*='kamababa'], a"
+  }
+}

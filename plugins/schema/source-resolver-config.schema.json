@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/source-resolver-config.schema.json",
+  "title": "Source Resolver Plugin Configuration",
+  "type": "object",
+  "required": ["resolver_id", "enabled", "supported_domains", "supported_formats", "request_policy"],
+  "additionalProperties": false,
+  "properties": {
+    "resolver_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,98}[a-z0-9]$" },
+    "enabled": { "type": "boolean" },
+    "supported_domains": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9.-]+\\.[a-z]{2,}$" }
+    },
+    "supported_formats": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "enum": ["hls", "dash", "progressive_mp4", "webm", "audio", "embedded_web"] }
+    },
+    "supports_drm_declaration": { "type": "boolean", "default": true },
+    "request_policy": {
+      "type": "object",
+      "required": ["timeout_ms", "max_response_bytes", "max_redirects"],
+      "additionalProperties": false,
+      "properties": {
+        "timeout_ms": { "type": "integer", "minimum": 1000, "maximum": 60000 },
+        "max_response_bytes": { "type": "integer", "minimum": 1024, "maximum": 52428800 },
+        "max_redirects": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "allowed_headers": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+        }
+      }
+    }
+  }
+}

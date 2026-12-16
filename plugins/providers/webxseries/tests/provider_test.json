@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.webxseries",
+  "original_provider_id": "webxseries",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L459-L501"
+}

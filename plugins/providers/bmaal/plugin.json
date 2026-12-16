@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.provider.bmaal",
+  "name": "BMaal",
+  "description": "Migrated declarative provider configuration from Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1162-L1204.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "catalog:read",
+    "metadata:read",
+    "download:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "491ba9968733d026b8e8afb05e6056c6ae0fcc804ff8fee98b327452633a88ea",
+    "signature": null,
+    "key_id": null
+  },
+  "metadata": {
+    "original_provider_id": "bmaal",
+    "family_id": "web_series_family",
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1162-L1204"
+  }
+}

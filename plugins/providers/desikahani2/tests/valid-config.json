@@ -1,0 +1,21 @@
+{
+  "provider_id": "org.thedesitadka.provider.desikahani2",
+  "enabled": true,
+  "base_url": "https://desikahani2.net",
+  "allowed_domains": [
+    "desikahani2.net"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

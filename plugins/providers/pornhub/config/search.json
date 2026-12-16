@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/video/search",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "li.videoBox, .pcVideoListItem, .videoblock, ul#videoCategory li, .nf-videos li, div.phimage",
+    "title": "span.title a, .title a, a[title], img[alt]",
+    "url": "a[href*='view_video.php'], a.linkVideoThumb, a[href*='/view_video']"
+  }
+}

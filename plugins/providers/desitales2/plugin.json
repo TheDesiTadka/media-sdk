@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.provider.desitales2",
+  "name": "DesiTales2",
+  "description": "Migrated declarative provider configuration from Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "catalog:read",
+    "metadata:read",
+    "download:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "6deacf8b54997a9ed2cc4e5c94abd9de3d67982468b8c3d50eb72cf24a54a6e9",
+    "signature": null,
+    "key_id": null
+  },
+  "metadata": {
+    "original_provider_id": "desitales2",
+    "family_id": "kvs_tube_family",
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888"
+  }
+}

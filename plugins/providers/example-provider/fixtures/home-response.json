@@ -1,0 +1,15 @@
+{
+  "provider_id": "org.example.media.provider",
+  "items": [
+    {
+      "id": "vid-001",
+      "provider_id": "org.example.media.provider",
+      "content_type": "video",
+      "title": "Sample Open Documentary",
+      "detail_url": "https://example.org/watch/vid-001",
+      "thumbnail_url": "https://cdn.example.org/thumbs/vid-001.jpg",
+      "duration_seconds": 1200
+    }
+  ],
+  "pagination": { "page": 1, "has_next_page": true }
+}

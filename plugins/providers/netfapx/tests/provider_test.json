@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.netfapx",
+  "original_provider_id": "netfapx",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1632-L1673"
+}

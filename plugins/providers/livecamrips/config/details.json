@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "mode": "html_selector",
+  "endpoint_template": "/{id}",
+  "field_mapping": {
+    "title": "h1, h2, title",
+    "description": "div.tm-text-primary, p, .description",
+    "thumbnail_url": "meta[property='og:image'], img"
+  }
+}

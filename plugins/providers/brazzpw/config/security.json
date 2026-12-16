@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "brazzpw.com",
+    "brazzpw.xyz"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

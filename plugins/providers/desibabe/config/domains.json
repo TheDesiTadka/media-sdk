@@ -1,0 +1,9 @@
+{
+  "primary_domain": "desibabe.to",
+  "mirror_domains": [
+    "desibabe.net",
+    "www.desibabe.net",
+    "www.desibabe.to"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1248-L1288"
+}

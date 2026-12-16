@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/https://cineapse.net/api/categories?kind=movie",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

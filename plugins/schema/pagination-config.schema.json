@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/pagination-config.schema.json",
+  "title": "Pagination Plugin Configuration",
+  "type": "object",
+  "required": ["mode", "start_page", "page_size", "supports_infinite_scroll"],
+  "additionalProperties": false,
+  "properties": {
+    "mode": { "type": "string", "enum": ["page_number", "cursor", "offset", "none"] },
+    "start_page": { "type": "integer", "minimum": 0 },
+    "page_size": { "type": "integer", "minimum": 1, "maximum": 500 },
+    "page_param": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "cursor_path": { "type": ["string", "null"] },
+    "supports_infinite_scroll": { "type": "boolean" }
+  }
+}

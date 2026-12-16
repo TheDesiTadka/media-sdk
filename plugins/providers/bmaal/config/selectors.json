@@ -1,0 +1,8 @@
+{
+  "item": "article.video-card, article.post, article",
+  "title": "h2.loop-title a, h2.loop-title, h2 a, a[title]",
+  "thumbnail": "div.video-thumbnail img, img.wp-post-image, img",
+  "thumbnail_attr": "src",
+  "detail_url": "div.video-thumbnail a, h2.loop-title a, a",
+  "duration": "span.video-duration-badge, .duration"
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheDesiTadka/media-sdk/tests/site-compatibility/schemas/site-test.schema.json",
+  "title": "Per-Site Compatibility Test Configuration",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "provider_id",
+    "base_url",
+    "approved_domains",
+    "supported_capabilities",
+    "test_modes",
+    "test_timeout_ms",
+    "max_response_bytes",
+    "fixture_references",
+    "expected_metadata_fields",
+    "test_eligibility",
+    "last_verified_at"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "provider_id": { "type": "string", "pattern": "^[a-z0-9]+(\\.[a-z0-9_-]+)+$" },
+    "display_name": { "type": "string", "minLength": 1 },
+    "base_url": { "type": "string", "format": "uri", "pattern": "^https://" },
+    "approved_domains": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "supported_capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": ["catalog", "categories", "search", "metadata", "source_resolve", "playback", "subtitles", "download"]
+      }
+    },
+    "test_modes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "enum": ["plugin", "no_plugin"] }
+    },
+    "test_timeout_ms": { "type": "integer", "minimum": 100, "maximum": 60000 },
+    "max_response_bytes": { "type": "integer", "minimum": 1024, "maximum": 52428800 },
+    "fixture_references": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "home": { "type": "string" },
+        "categories": { "type": "string" },
+        "search": { "type": "string" },
+        "details": { "type": "string" },
+        "sources": { "type": "string" }
+      }
+    },
+    "expected_metadata_fields": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "test_eligibility": {
+      "type": "string",
+      "enum": ["fixture_only", "authorized_live_and_fixture", "disabled"]
+    },
+    "last_verified_at": { "type": "string", "format": "date-time" }
+  }
+}

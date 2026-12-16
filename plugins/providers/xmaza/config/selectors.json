@@ -1,0 +1,8 @@
+{
+  "item": "a.video, article, div.item, div.post",
+  "title": "h2.vtitle, a[title], h2, a",
+  "thumbnail": "a.video, img",
+  "thumbnail_attr": "data-bg, style",
+  "detail_url": "a.video, a",
+  "duration": ".duration"
+}

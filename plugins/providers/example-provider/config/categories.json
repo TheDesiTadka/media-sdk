@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "endpoint": "/api/v1/categories",
+  "static_categories": [
+    { "id": "featured", "name": "Featured", "path": "/api/v1/featured" },
+    { "id": "documentary", "name": "Documentary", "path": "/api/v1/documentary" }
+  ],
+  "response_mapping": {
+    "items": "$.categories",
+    "id": "$.id",
+    "name": "$.name",
+    "url": "$.url"
+  }
+}

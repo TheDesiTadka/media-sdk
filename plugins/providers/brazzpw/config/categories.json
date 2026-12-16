@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/categories/free-brazz-premium-full-new-2026/",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

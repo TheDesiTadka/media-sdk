@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.videos-list article",
+    "title": "a[title], img[alt], h2.entry-title a, h2 a, a",
+    "url": "a[href*='watchxxxfree.xyz/'], a[href*='/'], a"
+  }
+}

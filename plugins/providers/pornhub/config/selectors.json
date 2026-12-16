@@ -1,0 +1,8 @@
+{
+  "item": "li.videoBox, .pcVideoListItem, .videoblock, ul#videoCategory li, .nf-videos li, div.phimage",
+  "title": "span.title a, .title a, a[title], img[alt]",
+  "thumbnail": "img[data-thumb_url], img[data-src], img[data-mediumthumb], img[src]",
+  "thumbnail_attr": "data-thumb_url, data-src, data-mediumthumb, src",
+  "detail_url": "a[href*='view_video.php'], a.linkVideoThumb, a[href*='/view_video']",
+  "duration": "var.duration, .duration, span.duration"
+}

@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.xmaza",
+  "original_provider_id": "xmaza",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L977-L1017"
+}

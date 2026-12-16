@@ -1,0 +1,933 @@
+{
+  "schema_version": "1.0.0",
+  "revision": 2,
+  "generated_at": "2026-12-16T14:30:00Z",
+  "expires_at": "2027-12-16T14:30:00Z",
+  "signature": null,
+  "plugins": [
+    {
+      "id": "org.example.media.provider",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/example-provider/plugin.json",
+      "integrity": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.example.media.resolver",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/example-source-resolver/plugin.json",
+      "integrity": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.example.media.metadata",
+      "type": "metadata_provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "metadata/example-metadata-provider/plugin.json",
+      "integrity": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.example.media.subtitles",
+      "type": "subtitle_provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "subtitles/example-subtitle-provider/plugin.json",
+      "integrity": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.example.media.storage",
+      "type": "storage_adapter",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "storage/example-storage-adapter/plugin.json",
+      "integrity": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.kamababa1",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/kamababa1/plugin.json",
+      "integrity": {
+        "sha256": "18be0997b5e2aeb1a5568243e759278f2044c1a13e9e3dc6e39686f7cd8b66c5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.masa49",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/masa49/plugin.json",
+      "integrity": {
+        "sha256": "ba0f68d0f474619d00c09a361d0091460f030b3682bdf5ead51f957cd200c9bc"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.fsiblogxx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/fsiblogxx/plugin.json",
+      "integrity": {
+        "sha256": "b6507e50ad9f27c5ad25efcd01d2ef1c85aec9ac918afeab7b1d9d5621faf43b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.masahub2",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/masahub2/plugin.json",
+      "integrity": {
+        "sha256": "91a375ef8ff7025cc715e902970770b2479e7f5a935fa74b1e15a490d248701d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.aagmaal",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/aagmaal/plugin.json",
+      "integrity": {
+        "sha256": "b91fe84222d97d0e8f04d278aa9596d5a540a9f4713fc752c6415c25214cfde5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.fry99",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/fry99/plugin.json",
+      "integrity": {
+        "sha256": "c9f377a0ba9b55bff0f94e8cf24c527e61abf2135b64d61451114e6c362747ca"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.hitmaal",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/hitmaal/plugin.json",
+      "integrity": {
+        "sha256": "45e714540228785edaf836134aa4711e3f8aae2350597a3c67b4109dd95f2986"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.webxseries",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/webxseries/plugin.json",
+      "integrity": {
+        "sha256": "13647983ad987e9cb914b8ce05c9dac27447e1dbf4251019ba73bf0df1703e9e"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desibf",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desibf/plugin.json",
+      "integrity": {
+        "sha256": "23ddada64641d0752a7c8988f34009eacea8d9dcb267a40997e7a571a7af4f48"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.antarvasnabf",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/antarvasnabf/plugin.json",
+      "integrity": {
+        "sha256": "85a83761be0dba7ebaa59c478eced1ab14a5035f6319b461f548db90a5125aba"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desisex",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desisex/plugin.json",
+      "integrity": {
+        "sha256": "75dc81e6e08816d4e1f1ddbb37cbe42b3a8a300cdd7fe20fc4d254c9f386250b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.ixiporn",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/ixiporn/plugin.json",
+      "integrity": {
+        "sha256": "b7a5d05f32609e31fb6fb2ff96538801ec9196bda0ff9a06858b706719d095a1"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.masafun",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/masafun/plugin.json",
+      "integrity": {
+        "sha256": "2c8d4aea703692674a912ecae26e0542edab1354c0faad3ba4b88d07a78b7e9b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.uncutmaza",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/uncutmaza/plugin.json",
+      "integrity": {
+        "sha256": "70cf9e8b7c172f7f14a68a50f31d3ebe9088b3a9d6633b777047e0acc8f4f9bd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.wowuncut",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/wowuncut/plugin.json",
+      "integrity": {
+        "sha256": "bee59865fec51a423c5e91603a56df5c9c00e15d5c9299d226b25a7475147e27"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desikahani2",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desikahani2/plugin.json",
+      "integrity": {
+        "sha256": "8ee16ff592e3f04de4e9b577b57a88b3ef460b09231050ed016453032a8a0301"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desitales2",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desitales2/plugin.json",
+      "integrity": {
+        "sha256": "79b73ef63f0356ff04acc53374b83601feb8f5feb586d66155f8153c5501d8a7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.indiansexstories3",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/indiansexstories3/plugin.json",
+      "integrity": {
+        "sha256": "7d5d35f32617907cf0d9daebcffc03154d64f356edf8f7213deb0ce5f08d72ab"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.xxxindianstories",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/xxxindianstories/plugin.json",
+      "integrity": {
+        "sha256": "4dc854b0ab8941f2dc389d313ddcc6dd7ab3330ecc617361870a6b84d090e067"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.xmaza",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/xmaza/plugin.json",
+      "integrity": {
+        "sha256": "1c3d2eee9de6db9563b988ffa63c8b7136644b0ee537f3aa3725e073a5405f85"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.xnxx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/xnxx/plugin.json",
+      "integrity": {
+        "sha256": "25adce5fb743bc0a04873e23cdb1011eae34e1e3594c35b05f087cbfcf44d1c4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.xvideos",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/xvideos/plugin.json",
+      "integrity": {
+        "sha256": "532f8e145de7258d1888e70085072c721ad1cccd5d11550e473cd1e39c03d8fe"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.aagmaal_com",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/aagmaal_com/plugin.json",
+      "integrity": {
+        "sha256": "4af28b231e9e4e83e73161dab64298521a736ecd16fd656c7b0cccecb354500e"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.bmaal",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/bmaal/plugin.json",
+      "integrity": {
+        "sha256": "0c1daea2153f3e7a2f8ac7235f2ebcecd71765b3ef92365ff7fe1f559df0d4a6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.chiggywiggy",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/chiggywiggy/plugin.json",
+      "integrity": {
+        "sha256": "3c9a023b17dfb9dbf1bffcb027ada96c0d2c5aa3888ad2bf8bdf3e023b1ec82f"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desibabe",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desibabe/plugin.json",
+      "integrity": {
+        "sha256": "a11c6386b7873c6c2466e7ba9130cd10ae78357d93816928f0f3b2d0dda14a02"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desigirlxx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desigirlxx/plugin.json",
+      "integrity": {
+        "sha256": "f846015cc629e3a7de91e883d1ea933ca3769bb3315b4cb2e934d3e969d3575c"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desimaals",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desimaals/plugin.json",
+      "integrity": {
+        "sha256": "23e9594a8006c54653a57d67ed0baa3c2643472cf1a8a732356688fc4d7948f5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.desivideo",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/desivideo/plugin.json",
+      "integrity": {
+        "sha256": "a1741b807838ca22ef64e5bb83dc67815fc19dc73feddaabf8e4b6e95778f1ba"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.brazzpw",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/brazzpw/plugin.json",
+      "integrity": {
+        "sha256": "b723ccc8bd008110cce8bc360d97f0b4c5bedb6565356307e3ddfaa7fc584a8d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.fpo",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/fpo/plugin.json",
+      "integrity": {
+        "sha256": "b44089f31cfc0339dcae2a995f14cffb0e9572e690b4875e38e465cad9c9d7fd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.hello",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/hello/plugin.json",
+      "integrity": {
+        "sha256": "5f28747edf41bcecb6258465f7a9ddeb93415b74f2e7e45a40bc6a63756e2fd8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.hqporner",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/hqporner/plugin.json",
+      "integrity": {
+        "sha256": "cfdaf76c5cd29dba2fb0dfaf1f50894f9a632fbc00d6f412a2eb1de4ec57f80d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.max",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/max/plugin.json",
+      "integrity": {
+        "sha256": "64121486386a6203a7c0f4500147a88f7f44555625260206de26f73fdd06d4e5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.netfapx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/netfapx/plugin.json",
+      "integrity": {
+        "sha256": "b180e288249e207d1908495c0a757181f4648b8c0b385f6aeb3fd35178d21600"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.ok_porn",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/ok_porn/plugin.json",
+      "integrity": {
+        "sha256": "2de884d7273e5ab33fdce7769ec359b2f0ef1aab284c3baef8187f4b0c3ae6f4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.ok_xxx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/ok_xxx/plugin.json",
+      "integrity": {
+        "sha256": "a04abd4455901b29864ebf11b90cd729915b1fbd2e21b3291db61076cab7de49"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.perfectgirls",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/perfectgirls/plugin.json",
+      "integrity": {
+        "sha256": "b4bc3ddd9d7d62090492496526050d00ffb3ba44f829ba77528a352458f743bd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.porn4days",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/porn4days/plugin.json",
+      "integrity": {
+        "sha256": "392a97c562bf3bd7ad4f360704c7d285b96ff02581bda998cd23a0c63ba8e021"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornhat",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornhat/plugin.json",
+      "integrity": {
+        "sha256": "7e227181cc60e82999efdda2075922626c8ea86b262f4730f0707f9faf5404fb"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornhd4k",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornhd4k/plugin.json",
+      "integrity": {
+        "sha256": "277d1801e0636a8880abe4049b379dc4786ee28ec011a4616c3f91d432fe3e14"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornhouse",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornhouse/plugin.json",
+      "integrity": {
+        "sha256": "320ee4d05239c9fd245399843eb128804d83dc90cacb3dba1a3823c9a98c69a4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornmz",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornmz/plugin.json",
+      "integrity": {
+        "sha256": "c642d691d8a453e3d5e826db84e4657d7bb4fdf5b8c72ba627a8070d20856a02"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornstars_tube",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornstars_tube/plugin.json",
+      "integrity": {
+        "sha256": "b135885c1246fa25543a7c9e732facaef6511085ff084c947a15aad34887a966"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.sxyprn",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/sxyprn/plugin.json",
+      "integrity": {
+        "sha256": "a19d870df4af59021237feedc6a54945de9b960cff226997e60caad5ae56e9ad"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.watchxxxfree",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/watchxxxfree/plugin.json",
+      "integrity": {
+        "sha256": "38cbd163bdf69860851ec0f6b0fb061979f8bd9623763d2d4613ed65abdd28f7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.lalamasa",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/lalamasa/plugin.json",
+      "integrity": {
+        "sha256": "95a55d1304c140ded94a4e730cfa3bb3b9c97b707c196d5293c3815429a94d1f"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.watchoerotic",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/watchoerotic/plugin.json",
+      "integrity": {
+        "sha256": "8bd346e8a3dd25f985a321be036a2e1528520ac5ee7d6b78d3385199c0a04571"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.prmovies",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/prmovies/plugin.json",
+      "integrity": {
+        "sha256": "2db101d2bea512b21d07a9176636118ef4bb79bfa40ed262dd37f002b1edac7d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.prmovies_church",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/prmovies_church/plugin.json",
+      "integrity": {
+        "sha256": "0daacec564b375975e63a33ac581b722c5386f030a03569cc8ca4c170730caff"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornhub",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornhub/plugin.json",
+      "integrity": {
+        "sha256": "ed8f89982e8baba8b9522e00a1c8c785c3926b7466415474f22997d5277007d5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.xhamster",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/xhamster/plugin.json",
+      "integrity": {
+        "sha256": "1cd340c2112571fbcb8bf06e91f764c14cd6b6c725fa3771d0810bfadb0bc375"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.redtube",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/redtube/plugin.json",
+      "integrity": {
+        "sha256": "2100a4d2a68cc085816eaa81154763cd38fe945b2aeb61d3d7158e77da5cbedd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.youporn",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/youporn/plugin.json",
+      "integrity": {
+        "sha256": "3adb3fba3cc406a408cc48e8251dfaf32975f2ea1152e35e80d83ff0061831a0"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.tube8",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/tube8/plugin.json",
+      "integrity": {
+        "sha256": "508b63916aaa732cc8a32f4a215cd44a3ff46f42040950fe092cd93ad3224380"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.freeonestube",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/freeonestube/plugin.json",
+      "integrity": {
+        "sha256": "6dcf68caac509dcb93ca1cca9c127c9a5f01f28177a38820dc4eaa326c6da88b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.spankbang",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/spankbang/plugin.json",
+      "integrity": {
+        "sha256": "7abc2eb55ac6501049f21af0983b26a802a8c6661e2271f98662ec5f0c2d4c8b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.tnaflix",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/tnaflix/plugin.json",
+      "integrity": {
+        "sha256": "378b78f18013df31d4e5a9bc14c94035378a61288b226f67df400d77920a68dd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.empflix",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/empflix/plugin.json",
+      "integrity": {
+        "sha256": "961a904a45cbf056def34e9ce5d78490cad0b7f4f926b7088e9b68e262f36874"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.beeg",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/beeg/plugin.json",
+      "integrity": {
+        "sha256": "a5715ce0d7817ceb9c091bad4e6fb69342e021bbb17a73cbcf5448400e234132"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.youjizz",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/youjizz/plugin.json",
+      "integrity": {
+        "sha256": "05cf7f26a2bd77657774d4571395fe22b994a83a8d994b3cb67bfe462466a2fd"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.eporner",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/eporner/plugin.json",
+      "integrity": {
+        "sha256": "96a7ac3d0617edc5b7eff28b78acfdeb0e2e3b787c8d985cc98da0ab060e9e2d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.drtuber",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/drtuber/plugin.json",
+      "integrity": {
+        "sha256": "60afd428685e479d62c2ced2ecec8496450cbf441443df4b5e2666467c19135b"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.nuvid",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/nuvid/plugin.json",
+      "integrity": {
+        "sha256": "726481dce1a0d184d79dc3c7cf5485d6eaa567ef6a974a8797ec2d121e03736a"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.pornone",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/pornone/plugin.json",
+      "integrity": {
+        "sha256": "fdef9dbf007a92d05945421d92b533d607c77ecc2f9b66f374bf865bd3e59cfa"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.definebabe",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/definebabe/plugin.json",
+      "integrity": {
+        "sha256": "1a8dd2634482bf94a5ba70e28834042ce761410c23bc77946b9f20275436232f"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.three_movs",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/three_movs/plugin.json",
+      "integrity": {
+        "sha256": "e0851a06af5df07d91fb8d6b68983d112c358736851185305f300f00226529d6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.txxx",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/txxx/plugin.json",
+      "integrity": {
+        "sha256": "c6768a62139ffde23c7d9139d8b4859c56dbcb87b76e972fac102a708c143243"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.upornia",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/upornia/plugin.json",
+      "integrity": {
+        "sha256": "2964ef1158ebb31174ef22272f55c0a04a434ad9acce8c5293b25e26f7b8108d"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.hdzog",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/hdzog/plugin.json",
+      "integrity": {
+        "sha256": "c6b8f56eef814038321b894673f2fdceec121b1620eed81f3e3d7a64a5949389"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.movienerds",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/movienerds/plugin.json",
+      "integrity": {
+        "sha256": "4975127dca8e17419004bd19fe95740445d2a0d8f9befb6080e12946997a5c42"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.cineapse",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/cineapse/plugin.json",
+      "integrity": {
+        "sha256": "b2779082f71602f286fd9201f506312a541b038fa7887e3b134ff5a469b35366"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.masahub",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/masahub/plugin.json",
+      "integrity": {
+        "sha256": "db1c168b5db9c1a997a73e75e38437807a73986ac168ce4096c7d441686be9fe"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.provider.livecamrips",
+      "type": "provider",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "providers/livecamrips/plugin.json",
+      "integrity": {
+        "sha256": "11ea6dc2cccd7e488b7185e3705e5c51c19c7ec3a5ab8965c4731b8981cfc29a"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.resolver.firestream",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/firestream/plugin.json",
+      "integrity": {
+        "sha256": "381be2373536b17e61c6d0283757d8c7117bc1b48e795155288598f1dd9017eb"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.resolver.mydaddy",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/mydaddy/plugin.json",
+      "integrity": {
+        "sha256": "2bfff6c51174293e0b6fb43125938ec9aa4d16dfc2b9b03b8b0a41b409ee77f7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.resolver.playmate",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/playmate/plugin.json",
+      "integrity": {
+        "sha256": "36faca8c2b31404140db8587d62055235f0afee339a2f7974904fee7430efdb6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.resolver.vidara",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/vidara/plugin.json",
+      "integrity": {
+        "sha256": "d918c9c7a1707f7d9ed158e5dabca24d3011e0901d6a7a8397fdf60e73f47585"
+      },
+      "status": "active"
+    },
+    {
+      "id": "org.thedesitadka.resolver.vixeo",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/vixeo/plugin.json",
+      "integrity": {
+        "sha256": "dd06fa3b9a84641ed7fce3e0db746451b5677a3468a6e2e862a488d93053672b"
+      },
+      "status": "active"
+    }
+  ]
+}

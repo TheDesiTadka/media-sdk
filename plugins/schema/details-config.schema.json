@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/details-config.schema.json",
+  "title": "Details Plugin Configuration",
+  "type": "object",
+  "required": ["enabled", "mode", "field_mapping"],
+  "additionalProperties": false,
+  "properties": {
+    "enabled": { "type": "boolean" },
+    "mode": { "type": "string", "enum": ["json_api", "html_selector", "rss"] },
+    "endpoint_template": { "type": "string", "maxLength": 300 },
+    "field_mapping": {
+      "type": "object",
+      "required": ["title", "description"],
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  }
+}

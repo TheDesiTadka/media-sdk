@@ -1,0 +1,9 @@
+{
+  "primary_domain": "desivideo.net",
+  "mirror_domains": [
+    "desivideo.us",
+    "www.desivideo.net",
+    "www.desivideo.us"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1374-L1414"
+}

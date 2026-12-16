@@ -1,0 +1,9 @@
+{
+  "adapter": "html_selector",
+  "family_id": "movie_series_family",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3221-L3262"
+}

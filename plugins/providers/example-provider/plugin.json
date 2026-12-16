@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.example.media.provider",
+  "name": "Example Media Provider",
+  "description": "Safe synthetic reference provider plugin for UMS media-sdk.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": ["catalog", "categories", "search", "metadata", "download"],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": ["network:approved_domains", "catalog:read", "metadata:read", "download:request"],
+  "supported_platforms": ["android", "ios", "flutter", "web", "windows", "macos", "linux", "backend"],
+  "integrity": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": null,
+    "key_id": null
+  }
+}

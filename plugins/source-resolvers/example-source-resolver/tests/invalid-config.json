@@ -1,0 +1,11 @@
+{
+  "resolver_id": "org.example.media.resolver",
+  "enabled": true,
+  "supported_domains": [],
+  "supported_formats": ["torrent_bypass"],
+  "request_policy": {
+    "timeout_ms": 10,
+    "max_response_bytes": 10,
+    "max_redirects": 50
+  }
+}

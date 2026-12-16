@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/search/videos/{query}/{page}/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.vthumb, .box-tumb, div.th, div.video-thumb",
+    "title": "span.title, span.title_thumb, a[title], a.thumb_holder, a.title, img[alt]",
+    "url": "a.thumb_holder, a.vid_link, a.video-thumb, a[href*='/video/']"
+  }
+}

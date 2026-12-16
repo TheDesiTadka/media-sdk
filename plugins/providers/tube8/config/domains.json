@@ -1,0 +1,7 @@
+{
+  "primary_domain": "www.tube8.es",
+  "mirror_domains": [
+    "www.tube8.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2492-L2533"
+}

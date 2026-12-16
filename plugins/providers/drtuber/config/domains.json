@@ -1,0 +1,10 @@
+{
+  "primary_domain": "m.drtuber.desi",
+  "mirror_domains": [
+    "drtuber.com",
+    "drtuber.desi",
+    "www.drtuber.com",
+    "www.drtuber.desi"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2834-L2875"
+}

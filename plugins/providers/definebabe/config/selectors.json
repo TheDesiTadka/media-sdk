@@ -1,0 +1,8 @@
+{
+  "item": "div.models-videos__col, div.models-videos > div",
+  "title": "a[title], .models-footer p, .title",
+  "thumbnail": "img.thumb, img.img-fluid, img",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "a[href*='/video/'], a.models-image",
+  "duration": "span.video, .duration, span.time"
+}

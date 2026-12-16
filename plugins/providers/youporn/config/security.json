@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "m.youporn.com",
+    "www.you-porn.com",
+    "www.youporn.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

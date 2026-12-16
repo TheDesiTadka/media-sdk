@@ -1,0 +1,8 @@
+{
+  "item": "article.video-box, div.video-box, article[data-video-id]",
+  "title": "a.video-title-text, a.tm_video_title, img[alt], a[title]",
+  "thumbnail": "img.thumb-image, img[data-src], img[data-poster], img",
+  "thumbnail_attr": "data-src, data-poster, src",
+  "detail_url": "a[href*='/porn-video/'], a.tm_video_link, a",
+  "duration": "div.video-duration, div.tm_video_duration, .video-properties"
+}

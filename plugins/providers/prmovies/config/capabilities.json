@@ -1,0 +1,9 @@
+{
+  "adapter": "html_selector",
+  "family_id": "erotic_movies_family",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2234-L2275"
+}

@@ -1,0 +1,12 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "m.nuvid.org",
+    "nuvid.com",
+    "nuvid.org",
+    "www.nuvid.com",
+    "www.nuvid.org"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

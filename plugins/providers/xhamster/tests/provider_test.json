@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.xhamster",
+  "original_provider_id": "xhamster",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2363-L2404"
+}

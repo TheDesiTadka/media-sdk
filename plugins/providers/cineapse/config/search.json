@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/https://cineapse.net/tmdb/search/multi",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.movie-card, div.item",
+    "title": "h2, h3, .title",
+    "url": "a"
+  }
+}

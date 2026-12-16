@@ -1,0 +1,8 @@
+{
+  "item": "li.video, .video, article, .post",
+  "title": "a.title, a.thumb, h2 a, h2, a",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "a.title, a.thumb, a",
+  "duration": ".video-duration, .duration, .time"
+}

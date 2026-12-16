@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "max.porn",
+    "www.max.porn"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

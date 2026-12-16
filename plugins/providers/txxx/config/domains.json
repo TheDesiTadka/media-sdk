@@ -1,0 +1,7 @@
+{
+  "primary_domain": "txxx.com",
+  "mirror_domains": [
+    "www.txxx.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3049-L3090"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.resolver.firestream",
+  "name": "Firestream Source Resolver",
+  "description": "Migrated declarative source resolver config from Mobile/provider-engine/.../FirestreamResolverPlugin.kt (no JS unpacker or anti-bot bypass).",
+  "version": "1.0.0",
+  "type": "source_resolver",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "source_resolve"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/resolver.json"
+  },
+  "configuration_files": {
+    "source_resolver": "config/resolver.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "playback:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "7e22257794ff7aa98660dc9c6f8751b9fdc9d8c67237cc5b868a4c7a2804f767",
+    "signature": null,
+    "key_id": null
+  }
+}

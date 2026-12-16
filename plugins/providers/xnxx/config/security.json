@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "www.xnxx.com",
+    "www.xnxx.es",
+    "www.xnxx2.com",
+    "xnxx.health"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

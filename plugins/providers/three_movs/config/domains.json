@@ -1,0 +1,9 @@
+{
+  "primary_domain": "www.3movs.xxx",
+  "mirror_domains": [
+    "3movs.com",
+    "3movs.xxx",
+    "www.3movs.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3006-L3047"
+}

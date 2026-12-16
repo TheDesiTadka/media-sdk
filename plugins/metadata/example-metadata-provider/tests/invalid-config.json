@@ -1,0 +1,10 @@
+{
+  "provider_id": "org.example.media.metadata",
+  "enabled": true,
+  "base_url": "http://localhost:8080",
+  "supported_fields": [],
+  "request_policy": {
+    "timeout_ms": 1,
+    "max_response_bytes": 1
+  }
+}

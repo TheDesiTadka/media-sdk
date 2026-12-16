@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.hitmaal",
+  "original_provider_id": "hitmaal",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L416-L457"
+}

@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.desitales2",
+  "original_provider_id": "desitales2",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888"
+}

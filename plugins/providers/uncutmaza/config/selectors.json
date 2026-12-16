@@ -1,0 +1,8 @@
+{
+  "item": "div.videos a, article.thumb-block, article, div.post, div.item",
+  "title": "h2.entry-title a, h2 a, a[title], div.title, .video-title",
+  "thumbnail": "img[data-src], img[src], img",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "this",
+  "duration": "span.dur, .badge-duration, .duration"
+}

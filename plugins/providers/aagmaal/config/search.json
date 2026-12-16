@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "article.thumb-block, article.loop-video, article.post, article",
+    "title": "header.entry-header a, h2.entry-title a, h2 a, a[title], .cat-title",
+    "url": "header.entry-header a, a.thumb-pop, h2.entry-title a, a[title], a"
+  }
+}

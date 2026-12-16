@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "masa49.nl",
+    "www.masa49.nl"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

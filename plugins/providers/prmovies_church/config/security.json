@@ -1,0 +1,12 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "prmovies.church",
+    "prmovies.energy",
+    "prmovies.football",
+    "prmovies.fotbal",
+    "prmovies.futbol"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

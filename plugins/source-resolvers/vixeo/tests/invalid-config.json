@@ -1,0 +1,19 @@
+{
+  "resolver_id": "org.thedesitadka.resolver.vixeo",
+  "enabled": true,
+  "supported_domains": [],
+  "supported_formats": [
+    "hls",
+    "progressive_mp4"
+  ],
+  "supports_drm_declaration": false,
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 3,
+    "allowed_headers": [
+      "Referer",
+      "Range"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.tube8",
+  "original_provider_id": "tube8",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2492-L2533"
+}

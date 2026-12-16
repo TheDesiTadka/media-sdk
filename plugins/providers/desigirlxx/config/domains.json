@@ -1,0 +1,7 @@
+{
+  "primary_domain": "desigirlxx.beer",
+  "mirror_domains": [
+    "www.desigirlxx.beer"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1290-L1330"
+}

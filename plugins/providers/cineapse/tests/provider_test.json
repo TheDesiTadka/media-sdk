@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.cineapse",
+  "original_provider_id": "cineapse",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3221-L3262"
+}

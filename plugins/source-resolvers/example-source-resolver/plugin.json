@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.example.media.resolver",
+  "name": "Example Source Resolver",
+  "description": "Safe synthetic source resolver plugin returning authorized HLS and MP4 descriptors.",
+  "version": "1.0.0",
+  "type": "source_resolver",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": ["source_resolve"],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/resolver.json"
+  },
+  "configuration_files": {
+    "source_resolver": "config/resolver.json"
+  },
+  "dependencies": [],
+  "permissions": ["network:approved_domains", "playback:request"],
+  "supported_platforms": ["android", "ios", "flutter", "web", "windows", "macos", "linux", "backend"],
+  "integrity": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": null,
+    "key_id": null
+  }
+}

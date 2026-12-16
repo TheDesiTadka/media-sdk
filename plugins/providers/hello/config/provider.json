@@ -1,0 +1,21 @@
+{
+  "provider_id": "org.thedesitadka.provider.hello",
+  "enabled": true,
+  "base_url": "https://hello.porn",
+  "allowed_domains": [
+    "hello.porn"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "adapter": "html_selector",
+  "family_id": "aagmaal_com_family",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1106-L1160"
+}

@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/searches",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "article.video-box, div.video-box, article[data-video-id]",
+    "title": "a.video-title-text, a.tm_video_title, img[alt], a[title]",
+    "url": "a[href*='/porn-video/'], a.tm_video_link, a"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.brazzpw",
+  "original_provider_id": "brazzpw",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1416-L1457"
+}

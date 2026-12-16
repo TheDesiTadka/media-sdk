@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/api/v2/video/search/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.mb, div.video-box, div[data-id]",
+    "title": "p.mbtitle a, a[title], .mbtitle",
+    "url": "a[href^='/video-'], p.mbtitle a"
+  }
+}

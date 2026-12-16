@@ -1,0 +1,7 @@
+{
+  "item": "article, div.item, div.post",
+  "title": "h2 a, .title, a",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "a"
+}

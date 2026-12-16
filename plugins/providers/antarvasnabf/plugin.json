@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.provider.antarvasnabf",
+  "name": "AntarvasnaBF",
+  "description": "Migrated declarative provider configuration from Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L546-L587.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "catalog:read",
+    "metadata:read",
+    "download:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "0af5959d133ef6413b24c314bd1583c380556e7b8028faa42eb2c616c3bfca5e",
+    "signature": null,
+    "key_id": null
+  },
+  "metadata": {
+    "original_provider_id": "antarvasnabf",
+    "family_id": "clean_tube_family",
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L546-L587"
+  }
+}

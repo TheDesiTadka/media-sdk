@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "org.thedesitadka.provider.aagmaal_com",
+  "display_name": "AagMaal.com",
+  "base_url": "https://aagmaal.com",
+  "approved_domains": [
+    "aagmaal.bz",
+    "aagmaal.com",
+    "cine350.com",
+    "govmaal.com",
+    "kaamuu.cfd",
+    "kaamuu.com",
+    "kambihub.com",
+    "sohot.cyou",
+    "webmaal.bz",
+    "webmaal.info",
+    "www.aagmaal.help"
+  ],
+  "supported_capabilities": [
+    "download",
+    "search"
+  ],
+  "test_modes": [
+    "plugin",
+    "no_plugin"
+  ],
+  "test_timeout_ms": 15000,
+  "max_response_bytes": 5242880,
+  "fixture_references": {},
+  "expected_metadata_fields": [
+    "id",
+    "provider_id",
+    "content_type",
+    "title",
+    "detail_url"
+  ],
+  "test_eligibility": "fixture_only",
+  "last_verified_at": "2026-12-16T14:30:00Z"
+}

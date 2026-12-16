@@ -1,0 +1,7 @@
+{
+  "adapter_id": "org.example.media.storage",
+  "enabled": true,
+  "storage_scope": "app_sandbox",
+  "max_cache_bytes": 104857600,
+  "sanitize_filenames": true
+}

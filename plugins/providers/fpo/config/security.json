@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "fpo.xxx",
+    "www.fpo.xxx"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

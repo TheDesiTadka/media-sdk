@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.antarvasnabf",
+  "original_provider_id": "antarvasnabf",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L546-L587"
+}

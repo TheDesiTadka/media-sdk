@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "3movs.com",
+    "3movs.xxx",
+    "www.3movs.com",
+    "www.3movs.xxx"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

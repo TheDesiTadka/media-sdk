@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.fpo",
+  "original_provider_id": "fpo",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1460-L1501"
+}

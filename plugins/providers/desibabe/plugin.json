@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.provider.desibabe",
+  "name": "DesiBabe",
+  "description": "Migrated declarative provider configuration from Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1248-L1288.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "catalog:read",
+    "metadata:read",
+    "download:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "984f1b5f42c89f93740e8fad8f309526029ce309fe910168de0a0e4cc89b77e3",
+    "signature": null,
+    "key_id": null
+  },
+  "metadata": {
+    "original_provider_id": "desibabe",
+    "family_id": "direct_cdn_family",
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1248-L1288"
+  }
+}

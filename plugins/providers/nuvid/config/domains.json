@@ -1,0 +1,10 @@
+{
+  "primary_domain": "m.nuvid.org",
+  "mirror_domains": [
+    "nuvid.com",
+    "nuvid.org",
+    "www.nuvid.com",
+    "www.nuvid.org"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2877-L2918"
+}

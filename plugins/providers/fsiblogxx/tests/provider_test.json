@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.fsiblogxx",
+  "original_provider_id": "fsiblogxx",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L247-L286"
+}

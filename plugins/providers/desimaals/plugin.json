@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.provider.desimaals",
+  "name": "DesiMaals",
+  "description": "Migrated declarative provider configuration from Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1332-L1372.",
+  "version": "1.0.0",
+  "type": "provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/provider.json"
+  },
+  "configuration_files": {
+    "provider": "config/provider.json",
+    "categories": "config/categories.json",
+    "search": "config/search.json",
+    "details": "config/details.json",
+    "pagination": "config/pagination.json",
+    "selectors": "config/selectors.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "catalog:read",
+    "metadata:read",
+    "download:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "f922697acab99626a7fd8907c56434bffb4ef4e3c3a0e7d6755df8872cf2fb42",
+    "signature": null,
+    "key_id": null
+  },
+  "metadata": {
+    "original_provider_id": "desimaals",
+    "family_id": "direct_cdn_family",
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1332-L1372"
+  }
+}

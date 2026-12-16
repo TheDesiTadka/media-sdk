@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "desisex.site",
+    "www.desisex.site"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

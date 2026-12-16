@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "desibabe.net",
+    "desibabe.to",
+    "www.desibabe.net",
+    "www.desibabe.to"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

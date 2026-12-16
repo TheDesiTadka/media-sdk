@@ -1,0 +1,9 @@
+{
+  "primary_domain": "www.desimaals.fun",
+  "mirror_domains": [
+    "desimaals.com",
+    "desimaals.fun",
+    "www.desimaals.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1332-L1372"
+}

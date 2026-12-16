@@ -1,0 +1,6 @@
+{
+  "categories": [
+    { "id": "featured", "name": "Featured", "url": "https://example.org/category/featured" },
+    { "id": "documentary", "name": "Documentary", "url": "https://example.org/category/documentary" }
+  ]
+}

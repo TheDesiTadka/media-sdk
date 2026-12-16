@@ -1,0 +1,5 @@
+{
+  "primary_domain": "prmovies.com",
+  "mirror_domains": [],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2234-L2275"
+}

@@ -1,0 +1,7 @@
+{
+  "primary_domain": "bmaal.io",
+  "mirror_domains": [
+    "bmaal.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1162-L1204"
+}

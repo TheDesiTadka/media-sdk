@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "tnaflix.com",
+    "www.tnaflix.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "www.xvideos.com",
+    "www.xvideos.es",
+    "www.xvideos.red",
+    "www.xvideos3.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

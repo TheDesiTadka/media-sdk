@@ -1,0 +1,8 @@
+{
+  "item": "div.item, div.ml-item, div.video-item",
+  "title": "img[alt], a.title, h3 a, [title], a",
+  "thumbnail": "img[data-original], img[data-src], img",
+  "thumbnail_attr": "data-original, data-src, src",
+  "detail_url": "a[href*='/movies/'], a",
+  "duration": ".duration"
+}

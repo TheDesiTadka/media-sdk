@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/tags",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "org.thedesitadka.provider.nuvid",
+  "display_name": "NuVid",
+  "base_url": "https://m.nuvid.org",
+  "approved_domains": [
+    "m.nuvid.org",
+    "nuvid.com",
+    "nuvid.org",
+    "www.nuvid.com",
+    "www.nuvid.org"
+  ],
+  "supported_capabilities": [
+    "download",
+    "search"
+  ],
+  "test_modes": [
+    "plugin",
+    "no_plugin"
+  ],
+  "test_timeout_ms": 15000,
+  "max_response_bytes": 5242880,
+  "fixture_references": {},
+  "expected_metadata_fields": [
+    "id",
+    "provider_id",
+    "content_type",
+    "title",
+    "detail_url"
+  ],
+  "test_eligibility": "fixture_only",
+  "last_verified_at": "2026-12-16T14:30:00Z"
+}

@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "article.post, article.thumb-block, article.video-preview-item, article, div.item",
+    "title": "a[title], h2.entry-title a, h2 a, a.title, a",
+    "url": "a[href*='/video/id='], a[href*='/video/'], a[href*='pornmz.com/video/'], a"
+  }
+}

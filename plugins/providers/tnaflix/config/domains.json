@@ -1,0 +1,7 @@
+{
+  "primary_domain": "www.tnaflix.com",
+  "mirror_domains": [
+    "tnaflix.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2621-L2662"
+}

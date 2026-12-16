@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "mode": "json_api",
+  "endpoint_template": "/api/v1/items/{id}",
+  "field_mapping": {
+    "title": "$.title",
+    "description": "$.description",
+    "thumbnail_url": "$.thumbnail"
+  }
+}

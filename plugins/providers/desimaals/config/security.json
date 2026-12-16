@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "desimaals.com",
+    "desimaals.fun",
+    "www.desimaals.com",
+    "www.desimaals.fun"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

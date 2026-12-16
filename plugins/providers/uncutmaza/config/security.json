@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "uncutmaza.cc",
+    "uncutmaza.io",
+    "uncutmaza.movie"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

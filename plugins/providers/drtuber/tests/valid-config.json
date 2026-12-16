@@ -1,0 +1,25 @@
+{
+  "provider_id": "org.thedesitadka.provider.drtuber",
+  "enabled": true,
+  "base_url": "https://m.drtuber.desi",
+  "allowed_domains": [
+    "drtuber.com",
+    "drtuber.desi",
+    "m.drtuber.desi",
+    "www.drtuber.com",
+    "www.drtuber.desi"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

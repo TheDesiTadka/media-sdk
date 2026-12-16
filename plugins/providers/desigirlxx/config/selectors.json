@@ -1,0 +1,8 @@
+{
+  "item": "article.loop-video, article.thumb-block, article.video-preview-item",
+  "title": "header h2 a, a[title]",
+  "thumbnail": "img.video-main-thumb, img",
+  "thumbnail_attr": "data-main-thumb, src, data-src",
+  "detail_url": "header h2 a, a",
+  "duration": ".duration"
+}

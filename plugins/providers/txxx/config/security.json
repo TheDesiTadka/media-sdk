@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "txxx.com",
+    "www.txxx.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

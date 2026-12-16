@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "livecamrips.to",
+    "www.livecamrips.to"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

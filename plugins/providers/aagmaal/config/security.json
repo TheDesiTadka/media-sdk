@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "aagmaal.date",
+    "aagmaal.dates",
+    "aagmaal.run",
+    "aagmaal.webcam"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

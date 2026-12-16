@@ -1,0 +1,8 @@
+{
+  "adapter": "html_selector",
+  "family_id": "masa_network_family",
+  "capabilities": [
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L288-L327"
+}

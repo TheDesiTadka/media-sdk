@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "desivideo.net",
+    "desivideo.us",
+    "www.desivideo.net",
+    "www.desivideo.us"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

@@ -1,0 +1,18 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "aagmaal.bz",
+    "aagmaal.com",
+    "cine350.com",
+    "govmaal.com",
+    "kaamuu.cfd",
+    "kaamuu.com",
+    "kambihub.com",
+    "sohot.cyou",
+    "webmaal.bz",
+    "webmaal.info",
+    "www.aagmaal.help"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

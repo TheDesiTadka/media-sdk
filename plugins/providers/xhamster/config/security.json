@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "xhamster.com",
+    "xhamster.desi",
+    "xhamster3.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

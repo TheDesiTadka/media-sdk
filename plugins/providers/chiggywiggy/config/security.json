@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "chiggywiggy.cc",
+    "chiggywiggy.com",
+    "chiggywiggy.int.in"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

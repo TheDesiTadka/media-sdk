@@ -1,0 +1,22 @@
+{
+  "provider_id": "org.thedesitadka.provider.fpo",
+  "enabled": true,
+  "base_url": "https://www.fpo.xxx",
+  "allowed_domains": [
+    "fpo.xxx",
+    "www.fpo.xxx"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "primary_domain": "brazzpw.xyz",
+  "mirror_domains": [
+    "brazzpw.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1416-L1457"
+}

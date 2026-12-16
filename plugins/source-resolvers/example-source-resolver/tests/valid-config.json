@@ -1,0 +1,11 @@
+{
+  "resolver_id": "org.example.media.resolver",
+  "enabled": true,
+  "supported_domains": ["cdn.example.org"],
+  "supported_formats": ["hls"],
+  "request_policy": {
+    "timeout_ms": 10000,
+    "max_response_bytes": 2097152,
+    "max_redirects": 2
+  }
+}

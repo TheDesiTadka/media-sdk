@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "id": "src-hls-auto",
+      "url": "https://cdn.example.org/streams/sample/master.m3u8",
+      "type": "hls",
+      "mime_type": "application/x-mpegURL",
+      "quality": "auto",
+      "can_play": true,
+      "can_download": true,
+      "download_type": "hls_offline"
+    }
+  ]
+}

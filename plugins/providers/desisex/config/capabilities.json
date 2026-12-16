@@ -1,0 +1,9 @@
+{
+  "adapter": "html_selector",
+  "family_id": "direct_cdn_family",
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L589-L630"
+}

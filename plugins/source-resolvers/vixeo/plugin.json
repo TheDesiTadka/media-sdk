@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.thedesitadka.resolver.vixeo",
+  "name": "Vixeo Source Resolver",
+  "description": "Migrated declarative source resolver config from Mobile/provider-engine/.../VixeoResolverPlugin.kt (no JS unpacker or anti-bot bypass).",
+  "version": "1.0.0",
+  "type": "source_resolver",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": [
+    "source_resolve"
+  ],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/resolver.json"
+  },
+  "configuration_files": {
+    "source_resolver": "config/resolver.json"
+  },
+  "dependencies": [],
+  "permissions": [
+    "network:approved_domains",
+    "playback:request"
+  ],
+  "supported_platforms": [
+    "android",
+    "ios",
+    "flutter",
+    "web",
+    "windows",
+    "macos",
+    "linux",
+    "backend"
+  ],
+  "integrity": {
+    "sha256": "21f702ef3914745ed73db314667060e0ec2f9777e9d87745bc624f7a78aa7fe6",
+    "signature": null,
+    "key_id": null
+  }
+}

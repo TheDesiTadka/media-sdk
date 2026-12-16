@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "pornone.com",
+    "www.pornone.com",
+    "www.vporn.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

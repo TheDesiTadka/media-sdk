@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "id": "vid-001",
+      "title": "Sample Open Documentary",
+      "url": "https://example.org/watch/vid-001"
+    }
+  ],
+  "page": 1,
+  "has_next_page": false
+}

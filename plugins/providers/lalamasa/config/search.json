@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "article.vcard, article, div.item",
+    "title": "h3.vtitle, .vtitle, h2 a, a.vtitle, h2",
+    "url": "a"
+  }
+}

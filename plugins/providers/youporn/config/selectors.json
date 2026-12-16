@@ -1,0 +1,8 @@
+{
+  "item": "div.video-box, .four-col-content-item, .video_thumb, [data-video-id]",
+  "title": "a[title], .video-title-text, .video-title, span.title, p.tm_category_title, .categoryTitle p",
+  "thumbnail": "img[data-src], img[data-thumbnail], img[src]",
+  "thumbnail_attr": "data-src, data-thumbnail, src",
+  "detail_url": "a[href*='/watch/']",
+  "duration": ".video-duration, .duration"
+}

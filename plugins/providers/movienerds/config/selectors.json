@@ -1,0 +1,8 @@
+{
+  "item": "div.movie-card, div.item",
+  "title": "h2, h3, .title",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "a",
+  "duration": ".duration"
+}

@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/https://store.externulls.com/tag/recommends?type=other&slug=index",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

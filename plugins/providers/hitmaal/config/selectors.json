@@ -1,0 +1,8 @@
+{
+  "item": "a.video",
+  "title": "h2.vtitle, a[title]",
+  "thumbnail": "a.video",
+  "thumbnail_attr": "data-bg",
+  "detail_url": "a.video",
+  "duration": "span.time"
+}

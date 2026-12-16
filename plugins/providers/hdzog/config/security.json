@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "hdzog.com",
+    "www.hdzog.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

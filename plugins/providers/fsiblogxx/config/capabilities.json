@@ -1,0 +1,8 @@
+{
+  "adapter": "html_selector",
+  "family_id": "clean_tube_family",
+  "capabilities": [
+    "search"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L247-L286"
+}

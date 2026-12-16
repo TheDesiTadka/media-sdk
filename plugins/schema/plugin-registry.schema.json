@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/plugin-registry.schema.json",
+  "title": "UMS SDK Plugin Registry",
+  "description": "Registry indexing all independently versioned plugins, their relative manifest paths, compatibility ranges, and integrity digests.",
+  "type": "object",
+  "required": ["schema_version", "revision", "generated_at", "plugins"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$"
+    },
+    "revision": { "type": "integer", "minimum": 1 },
+    "generated_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "expires_at": {
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "signature": {
+      "type": ["object", "null"],
+      "required": ["algorithm", "key_id", "value"],
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": { "type": "string", "enum": ["ed25519"] },
+        "key_id": { "type": "string", "minLength": 1 },
+        "value": { "type": "string", "minLength": 64 }
+      }
+    },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "version", "spec_compatibility", "manifest_path", "integrity", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._-]{1,98}[a-z0-9]$"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["provider", "source_resolver", "metadata_provider", "subtitle_provider", "storage_adapter", "playback_adapter"]
+          },
+          "version": {
+            "type": "string",
+            "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-[0-9A-Za-z.-]+)?$"
+          },
+          "spec_compatibility": { "type": "string", "minLength": 5 },
+          "manifest_path": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*\\.\\.)(?!.*\\\\)[a-zA-Z0-9._/-]+/plugin\\.json$"
+          },
+          "integrity": {
+            "type": "object",
+            "required": ["sha256"],
+            "additionalProperties": false,
+            "properties": {
+              "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" }
+            }
+          },
+          "status": {
+            "type": "string",
+            "enum": ["active", "experimental", "deprecated", "disabled"]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/category-config.schema.json",
+  "title": "Category Plugin Configuration",
+  "type": "object",
+  "required": ["enabled", "endpoint", "response_mapping"],
+  "additionalProperties": false,
+  "properties": {
+    "enabled": { "type": "boolean" },
+    "endpoint": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "static_categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,63}$" },
+          "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "path": { "type": "string" }
+        }
+      }
+    },
+    "response_mapping": {
+      "type": "object",
+      "required": ["items", "id", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "items": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "url": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": ".ml-item, div.ml-item",
+    "title": ".mli-info h2, h2, a[oldtitle], img[alt]",
+    "url": "a.ml-mask, a"
+  }
+}

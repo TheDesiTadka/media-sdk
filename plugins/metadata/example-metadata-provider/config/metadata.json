@@ -1,0 +1,10 @@
+{
+  "provider_id": "org.example.media.metadata",
+  "enabled": true,
+  "base_url": "https://metadata.example.org",
+  "supported_fields": ["title", "description", "thumbnail_url", "duration_seconds", "tags", "languages"],
+  "request_policy": {
+    "timeout_ms": 10000,
+    "max_response_bytes": 2097152
+  }
+}

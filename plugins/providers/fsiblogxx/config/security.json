@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "fsiblogxx.com",
+    "www.fsiblogxx.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

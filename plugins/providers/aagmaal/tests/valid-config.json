@@ -1,0 +1,24 @@
+{
+  "provider_id": "org.thedesitadka.provider.aagmaal",
+  "enabled": true,
+  "base_url": "https://aagmaal.webcam",
+  "allowed_domains": [
+    "aagmaal.date",
+    "aagmaal.dates",
+    "aagmaal.run",
+    "aagmaal.webcam"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

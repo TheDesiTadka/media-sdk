@@ -1,0 +1,8 @@
+{
+  "provider_id": "org.example.media.provider",
+  "expected_min_categories": 1,
+  "expected_min_home_items": 1,
+  "expected_min_search_items": 1,
+  "expected_formats": ["hls", "mp4"],
+  "expected_no_plugin_mode_supported": true
+}

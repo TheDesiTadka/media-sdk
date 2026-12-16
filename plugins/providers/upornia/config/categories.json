@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/api/json/categories/86400/str.all.en.json",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

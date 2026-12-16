@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "api.movienerds.online",
+    "api.themoviedb.org",
+    "movienerds.site"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

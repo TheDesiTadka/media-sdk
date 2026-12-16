@@ -1,0 +1,7 @@
+{
+  "adapter_id": "org.example.media.storage",
+  "enabled": true,
+  "storage_scope": "memory_only",
+  "max_cache_bytes": 10485760,
+  "sanitize_filenames": true
+}

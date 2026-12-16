@@ -1,0 +1,8 @@
+{
+  "item": "div.video-item, div.item",
+  "title": "a.title, [title]",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "a[href*='/videos/']",
+  "duration": ".duration"
+}

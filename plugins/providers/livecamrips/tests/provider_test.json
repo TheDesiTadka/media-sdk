@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.livecamrips",
+  "original_provider_id": "livecamrips",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3308-L3350"
+}

@@ -1,0 +1,8 @@
+{
+  "item": "article.thumb-block, article.post",
+  "title": "a[title]",
+  "thumbnail": "video[poster], img",
+  "thumbnail_attr": "poster, src",
+  "detail_url": "a",
+  "duration": ".duration"
+}

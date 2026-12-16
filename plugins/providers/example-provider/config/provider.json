@@ -1,0 +1,14 @@
+{
+  "provider_id": "org.example.media.provider",
+  "enabled": true,
+  "base_url": "https://example.org",
+  "allowed_domains": ["example.org", "cdn.example.org"],
+  "content_types": ["video", "audio"],
+  "capabilities": ["catalog", "categories", "search", "metadata", "download"],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 120
+  }
+}

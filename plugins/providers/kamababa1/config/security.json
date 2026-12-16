@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "kamababa1.com",
+    "mykamababa.com",
+    "www.kamababa1.com",
+    "www.mykamababa.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

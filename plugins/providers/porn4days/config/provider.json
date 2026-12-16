@@ -1,0 +1,21 @@
+{
+  "provider_id": "org.thedesitadka.provider.porn4days",
+  "enabled": true,
+  "base_url": "https://porn4days.pw",
+  "allowed_domains": [
+    "porn4days.pw"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

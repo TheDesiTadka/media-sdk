@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.beeg",
+  "original_provider_id": "beeg",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2707-L2746"
+}

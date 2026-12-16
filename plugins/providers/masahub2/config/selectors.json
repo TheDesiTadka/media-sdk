@@ -1,0 +1,8 @@
+{
+  "item": "article.vcard, article, div.item",
+  "title": "h3.vtitle, .vtitle, h2 a, a.vtitle, h2",
+  "thumbnail": ".thumb, img",
+  "thumbnail_attr": "style",
+  "detail_url": "a",
+  "duration": "span.dur, .badge-duration"
+}

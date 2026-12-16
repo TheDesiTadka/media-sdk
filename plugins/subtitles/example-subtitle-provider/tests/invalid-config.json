@@ -1,0 +1,7 @@
+{
+  "provider_id": "org.example.media.subtitles",
+  "enabled": true,
+  "base_url": "ftp://subs.example.org",
+  "supported_formats": ["exe"],
+  "supported_languages": []
+}

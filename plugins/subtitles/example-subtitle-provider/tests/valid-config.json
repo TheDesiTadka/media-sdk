@@ -1,0 +1,7 @@
+{
+  "provider_id": "org.example.media.subtitles",
+  "enabled": true,
+  "base_url": "https://subs.example.org",
+  "supported_formats": ["vtt"],
+  "supported_languages": ["en"]
+}

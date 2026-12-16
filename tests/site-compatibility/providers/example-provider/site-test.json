@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "org.example.media.provider",
+  "display_name": "Example Media Provider",
+  "base_url": "https://example.org",
+  "approved_domains": ["example.org", "cdn.example.org"],
+  "supported_capabilities": ["catalog", "categories", "search", "metadata", "source_resolve", "playback"],
+  "test_modes": ["plugin", "no_plugin"],
+  "test_timeout_ms": 15000,
+  "max_response_bytes": 5242880,
+  "fixture_references": {
+    "home": "plugins/providers/example-provider/fixtures/home-response.json",
+    "categories": "plugins/providers/example-provider/fixtures/category-response.json",
+    "search": "plugins/providers/example-provider/fixtures/search-response.json",
+    "details": "plugins/providers/example-provider/fixtures/details-response.json",
+    "sources": "plugins/source-resolvers/example-source-resolver/fixtures/resolve-response.json"
+  },
+  "expected_metadata_fields": [
+    "id",
+    "provider_id",
+    "content_type",
+    "title",
+    "thumbnail_url",
+    "duration_seconds",
+    "detail_url",
+    "playback_availability"
+  ],
+  "test_eligibility": "fixture_only",
+  "last_verified_at": "2026-12-16T14:00:00Z"
+}

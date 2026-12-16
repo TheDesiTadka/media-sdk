@@ -1,0 +1,8 @@
+{
+  "item": "div.item, .video-item, div[data-video-id], article",
+  "title": "div.title a[title], strong.title, a.title, .video-title, a[title]",
+  "thumbnail": "img.thumb, img",
+  "thumbnail_attr": "data-webp",
+  "detail_url": "a",
+  "duration": "span.duration, .duration"
+}

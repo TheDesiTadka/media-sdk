@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# Node / TypeScript
+node_modules/
+dist/
+
+# Kotlin / Gradle
+.gradle/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+
+# Generated lab & intermediate report artifacts
+tests/site-compatibility/fixtures-cache/
+reports/site-compatibility/
+reports/PHASE_12/
+reports/final/
+reports/providers/

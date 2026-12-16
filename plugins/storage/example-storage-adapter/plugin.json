@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.example.media.storage",
+  "name": "Example Storage Adapter",
+  "description": "Synthetic sandboxed storage adapter plugin with strict filename sanitization.",
+  "version": "1.0.0",
+  "type": "storage_adapter",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": ["storage"],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/storage.json"
+  },
+  "configuration_files": {
+    "storage_adapter": "config/storage.json"
+  },
+  "dependencies": [],
+  "permissions": ["storage:plugin_cache"],
+  "supported_platforms": ["android", "ios", "flutter", "web", "windows", "macos", "linux", "backend"],
+  "integrity": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": null,
+    "key_id": null
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-16T14:30:00Z",
+  "providers": [
+    {
+      "provider_id": "org.example.media.provider",
+      "plugin_manifest": "plugins/providers/example-provider/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/example-provider/site-test.json",
+      "test_cases": "tests/site-compatibility/providers/example-provider/test-cases.json",
+      "expected_results": "tests/site-compatibility/providers/example-provider/expected-results.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.kamababa1",
+      "plugin_manifest": "plugins/providers/kamababa1/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/kamababa1/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.masa49",
+      "plugin_manifest": "plugins/providers/masa49/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/masa49/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.fsiblogxx",
+      "plugin_manifest": "plugins/providers/fsiblogxx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/fsiblogxx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.masahub2",
+      "plugin_manifest": "plugins/providers/masahub2/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/masahub2/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.aagmaal",
+      "plugin_manifest": "plugins/providers/aagmaal/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/aagmaal/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.fry99",
+      "plugin_manifest": "plugins/providers/fry99/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/fry99/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.hitmaal",
+      "plugin_manifest": "plugins/providers/hitmaal/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/hitmaal/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.webxseries",
+      "plugin_manifest": "plugins/providers/webxseries/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/webxseries/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desibf",
+      "plugin_manifest": "plugins/providers/desibf/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desibf/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.antarvasnabf",
+      "plugin_manifest": "plugins/providers/antarvasnabf/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/antarvasnabf/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desisex",
+      "plugin_manifest": "plugins/providers/desisex/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desisex/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.ixiporn",
+      "plugin_manifest": "plugins/providers/ixiporn/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/ixiporn/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.masafun",
+      "plugin_manifest": "plugins/providers/masafun/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/masafun/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.uncutmaza",
+      "plugin_manifest": "plugins/providers/uncutmaza/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/uncutmaza/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.wowuncut",
+      "plugin_manifest": "plugins/providers/wowuncut/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/wowuncut/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desikahani2",
+      "plugin_manifest": "plugins/providers/desikahani2/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desikahani2/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desitales2",
+      "plugin_manifest": "plugins/providers/desitales2/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desitales2/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.indiansexstories3",
+      "plugin_manifest": "plugins/providers/indiansexstories3/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/indiansexstories3/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.xxxindianstories",
+      "plugin_manifest": "plugins/providers/xxxindianstories/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/xxxindianstories/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.xmaza",
+      "plugin_manifest": "plugins/providers/xmaza/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/xmaza/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.xnxx",
+      "plugin_manifest": "plugins/providers/xnxx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/xnxx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.xvideos",
+      "plugin_manifest": "plugins/providers/xvideos/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/xvideos/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.aagmaal_com",
+      "plugin_manifest": "plugins/providers/aagmaal_com/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/aagmaal_com/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.bmaal",
+      "plugin_manifest": "plugins/providers/bmaal/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/bmaal/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.chiggywiggy",
+      "plugin_manifest": "plugins/providers/chiggywiggy/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/chiggywiggy/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desibabe",
+      "plugin_manifest": "plugins/providers/desibabe/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desibabe/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desigirlxx",
+      "plugin_manifest": "plugins/providers/desigirlxx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desigirlxx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desimaals",
+      "plugin_manifest": "plugins/providers/desimaals/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desimaals/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.desivideo",
+      "plugin_manifest": "plugins/providers/desivideo/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/desivideo/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.brazzpw",
+      "plugin_manifest": "plugins/providers/brazzpw/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/brazzpw/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.fpo",
+      "plugin_manifest": "plugins/providers/fpo/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/fpo/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.hello",
+      "plugin_manifest": "plugins/providers/hello/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/hello/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.hqporner",
+      "plugin_manifest": "plugins/providers/hqporner/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/hqporner/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.max",
+      "plugin_manifest": "plugins/providers/max/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/max/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.netfapx",
+      "plugin_manifest": "plugins/providers/netfapx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/netfapx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.ok_porn",
+      "plugin_manifest": "plugins/providers/ok_porn/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/ok_porn/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.ok_xxx",
+      "plugin_manifest": "plugins/providers/ok_xxx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/ok_xxx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.perfectgirls",
+      "plugin_manifest": "plugins/providers/perfectgirls/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/perfectgirls/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.porn4days",
+      "plugin_manifest": "plugins/providers/porn4days/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/porn4days/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornhat",
+      "plugin_manifest": "plugins/providers/pornhat/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornhat/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornhd4k",
+      "plugin_manifest": "plugins/providers/pornhd4k/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornhd4k/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornhouse",
+      "plugin_manifest": "plugins/providers/pornhouse/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornhouse/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornmz",
+      "plugin_manifest": "plugins/providers/pornmz/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornmz/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornstars_tube",
+      "plugin_manifest": "plugins/providers/pornstars_tube/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornstars_tube/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.sxyprn",
+      "plugin_manifest": "plugins/providers/sxyprn/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/sxyprn/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.watchxxxfree",
+      "plugin_manifest": "plugins/providers/watchxxxfree/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/watchxxxfree/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.lalamasa",
+      "plugin_manifest": "plugins/providers/lalamasa/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/lalamasa/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.watchoerotic",
+      "plugin_manifest": "plugins/providers/watchoerotic/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/watchoerotic/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.prmovies",
+      "plugin_manifest": "plugins/providers/prmovies/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/prmovies/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.prmovies_church",
+      "plugin_manifest": "plugins/providers/prmovies_church/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/prmovies_church/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornhub",
+      "plugin_manifest": "plugins/providers/pornhub/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornhub/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.xhamster",
+      "plugin_manifest": "plugins/providers/xhamster/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/xhamster/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.redtube",
+      "plugin_manifest": "plugins/providers/redtube/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/redtube/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.youporn",
+      "plugin_manifest": "plugins/providers/youporn/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/youporn/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.tube8",
+      "plugin_manifest": "plugins/providers/tube8/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/tube8/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.freeonestube",
+      "plugin_manifest": "plugins/providers/freeonestube/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/freeonestube/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.spankbang",
+      "plugin_manifest": "plugins/providers/spankbang/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/spankbang/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.tnaflix",
+      "plugin_manifest": "plugins/providers/tnaflix/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/tnaflix/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.empflix",
+      "plugin_manifest": "plugins/providers/empflix/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/empflix/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.beeg",
+      "plugin_manifest": "plugins/providers/beeg/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/beeg/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.youjizz",
+      "plugin_manifest": "plugins/providers/youjizz/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/youjizz/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.eporner",
+      "plugin_manifest": "plugins/providers/eporner/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/eporner/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.drtuber",
+      "plugin_manifest": "plugins/providers/drtuber/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/drtuber/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.nuvid",
+      "plugin_manifest": "plugins/providers/nuvid/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/nuvid/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.pornone",
+      "plugin_manifest": "plugins/providers/pornone/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/pornone/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.definebabe",
+      "plugin_manifest": "plugins/providers/definebabe/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/definebabe/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.three_movs",
+      "plugin_manifest": "plugins/providers/three_movs/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/three_movs/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.txxx",
+      "plugin_manifest": "plugins/providers/txxx/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/txxx/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.upornia",
+      "plugin_manifest": "plugins/providers/upornia/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/upornia/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.hdzog",
+      "plugin_manifest": "plugins/providers/hdzog/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/hdzog/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.movienerds",
+      "plugin_manifest": "plugins/providers/movienerds/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/movienerds/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.cineapse",
+      "plugin_manifest": "plugins/providers/cineapse/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/cineapse/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.masahub",
+      "plugin_manifest": "plugins/providers/masahub/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/masahub/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    },
+    {
+      "provider_id": "org.thedesitadka.provider.livecamrips",
+      "plugin_manifest": "plugins/providers/livecamrips/plugin.json",
+      "site_test_config": "tests/site-compatibility/providers/livecamrips/site-test.json",
+      "supports_plugin_mode": true,
+      "supports_no_plugin_mode": true
+    }
+  ]
+}

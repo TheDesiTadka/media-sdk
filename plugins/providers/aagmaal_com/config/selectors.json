@@ -1,0 +1,8 @@
+{
+  "item": "article.vp-card, article.post, article",
+  "title": "h2.vp-card__title a, h2.entry-title a, h2 a, a[title]",
+  "thumbnail": "a.vp-card__thumb img, img",
+  "thumbnail_attr": "src",
+  "detail_url": "a.vp-card__thumb, h2.vp-card__title a, h2.entry-title a, a",
+  "duration": ".duration, .vp-card__duration"
+}

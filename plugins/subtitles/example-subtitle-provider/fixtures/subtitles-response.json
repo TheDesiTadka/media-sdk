@@ -1,0 +1,12 @@
+{
+  "subtitles": [
+    {
+      "id": "sub-en",
+      "url": "https://subs.example.org/tracks/vid-001-en.vtt",
+      "language": "en",
+      "label": "English",
+      "format": "vtt",
+      "is_default": true
+    }
+  ]
+}

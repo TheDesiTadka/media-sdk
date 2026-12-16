@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "beeg.com",
+    "store.externulls.com"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

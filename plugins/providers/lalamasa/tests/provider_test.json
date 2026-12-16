@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.lalamasa",
+  "original_provider_id": "lalamasa",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2148-L2189"
+}

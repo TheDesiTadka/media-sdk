@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/selector-config.schema.json",
+  "title": "Declarative Selector Plugin Configuration",
+  "description": "Strictly declarative CSS selectors for authorized structured pages. Executable script patterns are forbidden.",
+  "type": "object",
+  "required": ["item", "title", "detail_url"],
+  "additionalProperties": false,
+  "properties": {
+    "item": { "$ref": "#/$defs/safeSelector" },
+    "title": { "$ref": "#/$defs/safeSelector" },
+    "thumbnail": { "$ref": "#/$defs/safeSelector" },
+    "thumbnail_attr": { "type": "string", "minLength": 1, "maxLength": 64, "default": "src" },
+    "detail_url": { "$ref": "#/$defs/safeSelector" },
+    "duration": { "type": ["string", "null"], "maxLength": 300 }
+  },
+  "$defs": {
+    "safeSelector": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "pattern": "^(?!(?:.*(?:javascript:|<script|eval\\(|document\\.cookie|window\\.|__proto__))).+$"
+    }
+  }
+}

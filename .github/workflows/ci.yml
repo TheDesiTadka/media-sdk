@@ -1,0 +1,77 @@
+name: Media SDK CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4288ae5247d05 # v5.6.0
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install jsonschema
+        run: python -m pip install --upgrade pip jsonschema
+
+      - name: Validate Plugin Manifests
+        run: python tools/validate_plugins.py
+
+      - name: Validate Plugin Registry
+        run: python tools/validate_registry.py
+
+      - name: Validate Plugin Configurations
+        run: python tools/validate_configs.py
+
+      - name: Run Python Security & Validation Unit Tests
+        run: python -m unittest discover -s tests -v
+
+  typescript-conformance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+
+      - name: Run TypeScript Conformance Consumer
+        run: node tests/interoperability/ts_conformance.ts
+
+  dart-sdk:
+    strategy:
+      matrix:
+        os: [ ubuntu-latest, windows-latest ]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Dart SDK
+        uses: dart-lang/setup-dart@e630b99d28a3b71860378cafdc2a067c71107f94 # v1.7.1
+
+      - name: Install Dart Dependencies
+        working-directory: sdk/dart
+        run: dart pub get
+
+      - name: Verify Formatting
+        working-directory: sdk/dart
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Run Static Analysis
+        working-directory: sdk/dart
+        run: dart analyze --fatal-infos
+
+      - name: Run Dart Unit Tests
+        working-directory: sdk/dart
+        run: dart test

@@ -1,0 +1,10 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "www.pornhub.com",
+    "www.pornhub.net",
+    "www.pornhub.org"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

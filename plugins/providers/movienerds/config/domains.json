@@ -1,0 +1,8 @@
+{
+  "primary_domain": "movienerds.site",
+  "mirror_domains": [
+    "api.movienerds.online",
+    "api.themoviedb.org"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3178-L3219"
+}

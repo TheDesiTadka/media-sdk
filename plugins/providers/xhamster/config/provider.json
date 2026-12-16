@@ -1,0 +1,23 @@
+{
+  "provider_id": "org.thedesitadka.provider.xhamster",
+  "enabled": true,
+  "base_url": "https://xhamster.com",
+  "allowed_domains": [
+    "xhamster.com",
+    "xhamster.desi",
+    "xhamster3.com"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

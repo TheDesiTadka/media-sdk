@@ -1,0 +1,12 @@
+{
+  "provider_id": "INVALID_ID",
+  "enabled": true,
+  "base_url": "http://127.0.0.1/local",
+  "content_types": [],
+  "capabilities": ["arbitrary_exec"],
+  "request_policy": {
+    "timeout_ms": 10,
+    "max_response_bytes": 10,
+    "max_redirects": 99
+  }
+}

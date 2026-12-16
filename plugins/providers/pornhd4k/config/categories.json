@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "endpoint": "/tag/asian",
+  "static_categories": [],
+  "response_mapping": {
+    "items": "a",
+    "id": "@href",
+    "name": "text",
+    "url": "@href"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "provider_id": "org.thedesitadka.provider.three_movs",
+  "enabled": true,
+  "base_url": "https://www.3movs.xxx",
+  "allowed_domains": [
+    "3movs.com",
+    "3movs.xxx",
+    "www.3movs.com",
+    "www.3movs.xxx"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

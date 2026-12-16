@@ -1,0 +1,24 @@
+{
+  "provider_id": "org.thedesitadka.provider.kamababa1",
+  "enabled": true,
+  "base_url": "https://www.mykamababa.com",
+  "allowed_domains": [
+    "kamababa1.com",
+    "mykamababa.com",
+    "www.kamababa1.com",
+    "www.mykamababa.com"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}

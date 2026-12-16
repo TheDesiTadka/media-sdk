@@ -1,0 +1,7 @@
+{
+  "adapter_id": "org.example.media.storage",
+  "enabled": true,
+  "storage_scope": "unrestricted_root",
+  "max_cache_bytes": 10,
+  "sanitize_filenames": false
+}

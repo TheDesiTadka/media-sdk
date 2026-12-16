@@ -1,0 +1,7 @@
+{
+  "primary_domain": "desisex.site",
+  "mirror_domains": [
+    "www.desisex.site"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L589-L630"
+}

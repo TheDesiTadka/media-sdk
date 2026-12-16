@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.example.media.subtitles",
+  "name": "Example Subtitle Provider",
+  "description": "Synthetic subtitle track discovery plugin for VTT and SRT tracks.",
+  "version": "1.0.0",
+  "type": "subtitle_provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": ["subtitles"],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/subtitles.json"
+  },
+  "configuration_files": {
+    "subtitle_provider": "config/subtitles.json"
+  },
+  "dependencies": [],
+  "permissions": ["network:approved_domains"],
+  "supported_platforms": ["android", "ios", "flutter", "web", "windows", "macos", "linux", "backend"],
+  "integrity": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": null,
+    "key_id": null
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "item": "article.type-porn-video, article.porn-video, div.porn-video, article",
+  "title": "h2.entry-title a, h2 a, a.entry-title, a",
+  "thumbnail": "img.attachment-medium, img",
+  "thumbnail_attr": "data-src",
+  "detail_url": "h2.entry-title a, h2 a, a",
+  "duration": ".duration, .time"
+}

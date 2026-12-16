@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.videos a, article.thumb-block, article, div.post, div.item",
+    "title": "h2.entry-title a, h2 a, a[title], div.title, .video-title",
+    "url": "this"
+  }
+}

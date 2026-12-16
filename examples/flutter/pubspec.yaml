@@ -1,0 +1,13 @@
+name: media_sdk_flutter_example
+description: Minimal Flutter integration example consuming pure Dart universal_media_sdk.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  universal_media_sdk:
+    path: ../../sdk/dart

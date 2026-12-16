@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.tnaflix",
+  "original_provider_id": "tnaflix",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2621-L2662"
+}

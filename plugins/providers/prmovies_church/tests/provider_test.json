@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.prmovies_church",
+  "original_provider_id": "prmovies_church",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2277-L2318"
+}

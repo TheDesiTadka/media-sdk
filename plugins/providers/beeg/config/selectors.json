@@ -1,0 +1,8 @@
+{
+  "item": "div.video, div.thumb, .item",
+  "title": "a[title], .title, h3",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "a",
+  "duration": ".duration"
+}

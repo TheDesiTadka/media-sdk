@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/search/{query}/",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div.thumb-block[id^='video_']",
+    "title": ".thumb-under p a[title], .thumb-under a[title], p.title a, .title a, a[title]",
+    "url": ".thumb-inside a[href*='/video-'], a[href*='/video-'], p.title a, .thumb a, a[href*='/video']"
+  }
+}

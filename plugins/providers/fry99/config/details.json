@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "mode": "html_selector",
+  "endpoint_template": "/{id}",
+  "field_mapping": {
+    "title": "h1.entry-title, h1",
+    "description": ".video_description, .entry-content p, .entry-content",
+    "thumbnail_url": "video[poster], meta[property='og:image']"
+  }
+}

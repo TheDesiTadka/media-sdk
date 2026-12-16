@@ -1,0 +1,11 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "spankbang.com",
+    "spankbang.net",
+    "spankbang.party",
+    "spankbang.porn"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

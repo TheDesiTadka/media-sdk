@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "bmaal.com",
+    "bmaal.io"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

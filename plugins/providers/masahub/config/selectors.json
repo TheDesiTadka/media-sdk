@@ -1,0 +1,8 @@
+{
+  "item": "main.site-main article.loop-video, article.loop-video",
+  "title": "header.entry-header span, a[title], header.entry-header h2 a",
+  "thumbnail": "img[data-src], img[src]",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "a",
+  "duration": "span.duration, .duration"
+}

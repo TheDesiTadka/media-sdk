@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "id": "org.example.media.metadata",
+  "name": "Example Metadata Provider",
+  "description": "Synthetic metadata enrichment plugin for UMS media-sdk.",
+  "version": "1.0.0",
+  "type": "metadata_provider",
+  "status": "active",
+  "author": "TheDesiTadka Contributors",
+  "license": "Apache-2.0",
+  "spec_compatibility": "^1.0.0",
+  "sdk_compatibility": "^0.1.0",
+  "capabilities": ["metadata"],
+  "entrypoint": {
+    "kind": "declarative_json",
+    "target": "config/metadata.json"
+  },
+  "configuration_files": {
+    "metadata": "config/metadata.json"
+  },
+  "dependencies": [],
+  "permissions": ["network:approved_domains", "metadata:read"],
+  "supported_platforms": ["android", "ios", "flutter", "web", "windows", "macos", "linux", "backend"],
+  "integrity": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "signature": null,
+    "key_id": null
+  }
+}

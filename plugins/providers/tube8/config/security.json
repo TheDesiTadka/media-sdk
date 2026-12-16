@@ -1,0 +1,9 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "www.tube8.com",
+    "www.tube8.es"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

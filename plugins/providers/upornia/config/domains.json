@@ -1,0 +1,7 @@
+{
+  "primary_domain": "upornia.com",
+  "mirror_domains": [
+    "www.upornia.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3092-L3133"
+}

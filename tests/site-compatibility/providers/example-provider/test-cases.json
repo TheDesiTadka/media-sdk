@@ -1,0 +1,17 @@
+{
+  "provider_id": "org.example.media.provider",
+  "connectivity_checks": {
+    "dns_check_mode": "synthetic_local",
+    "require_https": true,
+    "reject_private_ip_redirects": true
+  },
+  "search_queries": {
+    "valid_query": "sample",
+    "empty_query": "",
+    "no_results_query": "__nonexistent_media_query__"
+  },
+  "pagination": {
+    "page_size": 20,
+    "expected_first_page": 1
+  }
+}

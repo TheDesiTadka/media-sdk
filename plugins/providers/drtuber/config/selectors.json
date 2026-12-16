@@ -1,0 +1,8 @@
+{
+  "item": "a.th, a[data-video_id], a.video-thumb, div.th",
+  "title": "a[title], img[alt], a.title",
+  "thumbnail": "img.b-lazy, img[data-src], img",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "a[href*='/video/']",
+  "duration": "span.duration, strong.toolbar em, .time"
+}

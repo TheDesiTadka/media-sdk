@@ -1,0 +1,8 @@
+{
+  "item": "article.media-card",
+  "title": "h2.card-title a",
+  "thumbnail": "img.card-thumb",
+  "thumbnail_attr": "src",
+  "detail_url": "h2.card-title a",
+  "duration": "span.duration"
+}

@@ -1,0 +1,9 @@
+{
+  "primary_domain": "aagmaal.webcam",
+  "mirror_domains": [
+    "aagmaal.date",
+    "aagmaal.dates",
+    "aagmaal.run"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L329-L371"
+}

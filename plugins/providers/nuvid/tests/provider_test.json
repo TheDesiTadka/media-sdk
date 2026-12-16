@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.nuvid",
+  "original_provider_id": "nuvid",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2877-L2918"
+}

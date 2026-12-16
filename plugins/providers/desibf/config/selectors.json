@@ -1,0 +1,8 @@
+{
+  "item": "article, div.item, div.post",
+  "title": "h2.entry-title a, h2 a, a[title]",
+  "thumbnail": "img",
+  "thumbnail_attr": "src",
+  "detail_url": "h2.entry-title a, h2 a, a",
+  "duration": ".duration"
+}

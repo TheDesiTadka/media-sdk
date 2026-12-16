@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.desivideo",
+  "original_provider_id": "desivideo",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1374-L1414"
+}

@@ -1,0 +1,7 @@
+{
+  "primary_domain": "www.fpo.xxx",
+  "mirror_domains": [
+    "fpo.xxx"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1460-L1501"
+}

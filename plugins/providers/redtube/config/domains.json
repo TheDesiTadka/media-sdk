@@ -1,0 +1,8 @@
+{
+  "primary_domain": "www.redtube.com",
+  "mirror_domains": [
+    "www.redtube.net",
+    "www.redtube.xxx"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2406-L2447"
+}

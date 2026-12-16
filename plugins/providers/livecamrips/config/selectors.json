@@ -1,0 +1,8 @@
+{
+  "item": "div.jc-caption",
+  "title": "div.tm-text-gray, figcaption, a[href*='/model/'], a[href*='/video/'], a",
+  "thumbnail": "img[data-src], img[src]",
+  "thumbnail_attr": "src",
+  "detail_url": "figure a[href*='/video/'], figure a[href*='/model/'], a[href*='/video/'], a[href*='/model/'], a",
+  "duration": "figcaption span, span.tm-bg-dark, .tm-text-gray"
+}

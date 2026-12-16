@@ -1,0 +1,8 @@
+{
+  "item": "article.thumb-block, article.loop-video, article.post, article",
+  "title": "header.entry-header a, h2.entry-title a, h2 a, a[title], .cat-title",
+  "thumbnail": "img[data-src], img[data-lazy-src], img[data-original], img[data-webp], img[src], img",
+  "thumbnail_attr": "data-src, data-lazy-src, data-original, data-webp, src",
+  "detail_url": "header.entry-header a, a.thumb-pop, h2.entry-title a, a[title], a",
+  "duration": ".duration, span.hd, .thumb-block span"
+}

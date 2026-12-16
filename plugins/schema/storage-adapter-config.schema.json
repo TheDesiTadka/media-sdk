@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/storage-adapter-config.schema.json",
+  "title": "Storage Adapter Plugin Configuration",
+  "type": "object",
+  "required": ["adapter_id", "enabled", "storage_scope", "max_cache_bytes", "sanitize_filenames"],
+  "additionalProperties": false,
+  "properties": {
+    "adapter_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,98}[a-z0-9]$" },
+    "enabled": { "type": "boolean" },
+    "storage_scope": { "type": "string", "enum": ["app_sandbox", "scoped_media_store", "memory_only"] },
+    "max_cache_bytes": { "type": "integer", "minimum": 1048576 },
+    "sanitize_filenames": { "type": "boolean", "const": true }
+  }
+}

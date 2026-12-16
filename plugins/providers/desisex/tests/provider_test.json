@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.desisex",
+  "original_provider_id": "desisex",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L589-L630"
+}

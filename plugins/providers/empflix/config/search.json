@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "method": "GET",
+  "endpoint": "/search.php",
+  "min_query_length": 1,
+  "query_parameters": {
+    "query": "s",
+    "page": "page"
+  },
+  "response_mapping": {
+    "items": "div[data-vid]",
+    "title": "a.video-title, img[alt], a[title]",
+    "url": "a.video-title, a.video-thumb"
+  }
+}

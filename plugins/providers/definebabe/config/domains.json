@@ -1,0 +1,7 @@
+{
+  "primary_domain": "www.definebabe.com",
+  "mirror_domains": [
+    "definebabe.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2963-L3004"
+}

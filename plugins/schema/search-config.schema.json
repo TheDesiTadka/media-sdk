@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/search-config.schema.json",
+  "title": "Search Plugin Configuration",
+  "type": "object",
+  "required": ["enabled", "method", "endpoint", "query_parameters", "response_mapping"],
+  "additionalProperties": false,
+  "properties": {
+    "enabled": { "type": "boolean" },
+    "method": { "type": "string", "enum": ["GET", "POST"] },
+    "endpoint": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "min_query_length": { "type": "integer", "minimum": 1, "default": 1 },
+    "query_parameters": {
+      "type": "object",
+      "required": ["query"],
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "response_mapping": {
+      "type": "object",
+      "required": ["items", "title", "url"],
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "item": "div.mb, div.video-box, div[data-id]",
+  "title": "p.mbtitle a, a[title], .mbtitle",
+  "thumbnail": "img[data-src], img",
+  "thumbnail_attr": "data-src, src",
+  "detail_url": "a[href^='/video-'], p.mbtitle a",
+  "duration": "span.mblength, span.duration"
+}

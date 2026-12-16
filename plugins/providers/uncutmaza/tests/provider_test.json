@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.uncutmaza",
+  "original_provider_id": "uncutmaza",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L718-L759"
+}

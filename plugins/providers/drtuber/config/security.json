@@ -1,0 +1,12 @@
+{
+  "https_only": true,
+  "approved_domains": [
+    "drtuber.com",
+    "drtuber.desi",
+    "m.drtuber.desi",
+    "www.drtuber.com",
+    "www.drtuber.desi"
+  ],
+  "allow_private_ips": false,
+  "bypass_protections": false
+}

@@ -1,0 +1,7 @@
+{
+  "primary_domain": "hdzog.com",
+  "mirror_domains": [
+    "www.hdzog.com"
+  ],
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3135-L3176"
+}

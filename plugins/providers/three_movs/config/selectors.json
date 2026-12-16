@@ -1,0 +1,8 @@
+{
+  "item": "div.item.thumb",
+  "title": "a[title], a.title, [title]",
+  "thumbnail": "img",
+  "thumbnail_attr": "data-webp, data-src, src",
+  "detail_url": "a[href*='/videos/']",
+  "duration": ".time, .duration, span.time"
+}

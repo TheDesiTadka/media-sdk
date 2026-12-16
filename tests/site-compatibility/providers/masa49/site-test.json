@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "provider_id": "org.thedesitadka.provider.masa49",
+  "display_name": "Masa49",
+  "base_url": "https://www.masa49.nl",
+  "approved_domains": [
+    "masa49.nl",
+    "www.masa49.nl"
+  ],
+  "supported_capabilities": [
+    "download",
+    "search"
+  ],
+  "test_modes": [
+    "plugin",
+    "no_plugin"
+  ],
+  "test_timeout_ms": 15000,
+  "max_response_bytes": 5242880,
+  "fixture_references": {},
+  "expected_metadata_fields": [
+    "id",
+    "provider_id",
+    "content_type",
+    "title",
+    "detail_url"
+  ],
+  "test_eligibility": "fixture_only",
+  "last_verified_at": "2026-12-16T14:30:00Z"
+}

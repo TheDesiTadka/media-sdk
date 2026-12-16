@@ -1,0 +1,5 @@
+{
+  "provider_id": "org.thedesitadka.provider.masahub",
+  "original_provider_id": "masahub",
+  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3264-L3306"
+}

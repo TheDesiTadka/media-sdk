@@ -1,0 +1,8 @@
+{
+  "item": "div.videos-list article",
+  "title": "a[title], img[alt], h2.entry-title a, h2 a, a",
+  "thumbnail": "img.video-main-thumb, img",
+  "thumbnail_attr": "src",
+  "detail_url": "a[href*='watchxxxfree.xyz/'], a[href*='/'], a",
+  "duration": ".duration"
+}

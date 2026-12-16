@@ -1,0 +1,23 @@
+{
+  "provider_id": "org.thedesitadka.provider.uncutmaza",
+  "enabled": true,
+  "base_url": "https://uncutmaza.movie",
+  "allowed_domains": [
+    "uncutmaza.cc",
+    "uncutmaza.io",
+    "uncutmaza.movie"
+  ],
+  "content_types": [
+    "video"
+  ],
+  "capabilities": [
+    "download",
+    "search"
+  ],
+  "request_policy": {
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "rate_limit_rpm": 60
+  }
+}
