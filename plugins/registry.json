@@ -886,6 +886,17 @@
       "status": "active"
     },
     {
+      "id": "org.thedesitadka.resolver.luluvdo",
+      "type": "source_resolver",
+      "version": "1.0.0",
+      "spec_compatibility": "^1.0.0",
+      "manifest_path": "source-resolvers/luluvdo/plugin.json",
+      "integrity": {
+        "sha256": "966c4d5f5938d2ea3c62e661e62bbc3d78830b4c9121a4ed0ef7d4e6c7219e5b"
+      },
+      "status": "active"
+    },
+    {
       "id": "org.thedesitadka.resolver.mydaddy",
       "type": "source_resolver",
       "version": "1.0.0",
