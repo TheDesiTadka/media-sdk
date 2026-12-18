@@ -37,6 +37,25 @@
         "max_redirects": { "type": "integer", "minimum": 0, "maximum": 10 },
         "rate_limit_rpm": { "type": "integer", "minimum": 1, "maximum": 6000 }
       }
+    },
+    "cf_challenge": { "type": "boolean", "default": false },
+    "age_gate_cookie": { "type": ["string", "null"], "maxLength": 300 },
+    "referer_required": { "type": "boolean", "default": false },
+    "custom_headers": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "maxLength": 500 }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "verified_status": {
+          "type": "string",
+          "enum": ["WORKING", "PARTIAL", "CF_CHALLENGE", "GEO_BLOCKED", "TLS_ERROR", "UNREACHABLE", "UNVERIFIED"]
+        },
+        "last_verified_at": { "type": "string", "maxLength": 32 },
+        "notes": { "type": "string", "maxLength": 500 }
+      }
     }
   }
 }

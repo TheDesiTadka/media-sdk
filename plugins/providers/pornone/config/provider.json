@@ -19,5 +19,11 @@
     "max_response_bytes": 5242880,
     "max_redirects": 5,
     "rate_limit_rpm": 60
+  },
+  "cf_challenge": true,
+  "verification": {
+    "verified_status": "CF_CHALLENGE",
+    "last_verified_at": "2026-12-18",
+    "notes": "Cloudflare interactive verification (HTTP 403 CF-Ray TEZ)"
   }
 }

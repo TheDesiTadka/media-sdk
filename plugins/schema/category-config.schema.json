@@ -31,6 +31,12 @@
         "name": { "type": "string", "minLength": 1 },
         "url": { "type": "string" }
       }
-    }
+    },
+    "mode": { "type": "string", "enum": ["dynamic", "static", "hybrid"], "default": "dynamic" },
+    "include_path_patterns": { "type": "array", "items": { "type": "string", "maxLength": 200 } },
+    "exclude_path_patterns": { "type": "array", "items": { "type": "string", "maxLength": 200 } },
+    "exclude_labels": { "type": "array", "items": { "type": "string", "maxLength": 120 } },
+    "has_pagination": { "type": "boolean", "default": true },
+    "pagination_template": { "type": ["string", "null"], "maxLength": 300 }
   }
 }

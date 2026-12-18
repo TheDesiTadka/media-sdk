@@ -12,7 +12,21 @@
     "thumbnail": { "$ref": "#/$defs/safeSelector" },
     "thumbnail_attr": { "type": "string", "minLength": 1, "maxLength": 64, "default": "src" },
     "detail_url": { "$ref": "#/$defs/safeSelector" },
-    "duration": { "type": ["string", "null"], "maxLength": 300 }
+    "duration": { "type": ["string", "null"], "maxLength": 300 },
+    "exclude": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/safeSelector" }
+    },
+    "require_thumbnail": { "type": "boolean", "default": true },
+    "slug_fallback": { "type": "boolean", "default": true },
+    "title_regex_remove": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 200 }
+    },
+    "skip_thumb_patterns": {
+      "type": "array",
+      "items": { "type": "string", "maxLength": 200 }
+    }
   },
   "$defs": {
     "safeSelector": {

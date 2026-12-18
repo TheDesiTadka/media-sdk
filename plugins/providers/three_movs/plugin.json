@@ -64,7 +64,7 @@
     "requires_referer": false,
     "navigation": {
       "home": "/videos/",
-      "search": "/search/{query}/",
+      "search": "/search_videos/?q={query}",
       "page": "/videos/{page}/",
       "categories": "/categories/"
     }

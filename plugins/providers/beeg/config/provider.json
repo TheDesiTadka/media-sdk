@@ -18,5 +18,11 @@
     "max_response_bytes": 5242880,
     "max_redirects": 5,
     "rate_limit_rpm": 60
+  },
+  "cf_challenge": false,
+  "verification": {
+    "verified_status": "WORKING",
+    "last_verified_at": "2026-12-18",
+    "notes": "Home 48, P2 48, Search 48, HLS HTTP 200; categories typo fixed in 01bd721"
   }
 }
