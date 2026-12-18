@@ -1,5 +1,5 @@
 {
-  "item": ".video, .thumb, article.loop-video, article",
+  "item": ".cell.video, article.loop-video, article",
   "title": "a[title], .video-title, h2 a, img[alt]",
   "thumbnail": "img[src], img[data-src], img.thumb, img",
   "thumbnail_attr": "data-src, src",
