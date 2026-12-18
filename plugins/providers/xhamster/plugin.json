@@ -69,8 +69,14 @@
       "categories": "/categories"
     },
     "regex_rules": {
-      "player_extractor": "xhamster",
-      "age_cookie": "age_verified=1"
+      "player_extractor": "json_script_regex",
+      "age_cookie": "age_verified=1",
+      "script_block_regex": "window\\.initials\\s*=\\s*(\\{.+?\\});\\s*</script>",
+      "quality_url_regex": "\"(\\d+p)\"\\s*:\\s*\"([^\"]+\\.mp4[^\"]*)\"",
+      "stream_headers": {
+        "Referer": "https://xhamster.com/",
+        "Origin": "https://xhamster.com"
+      }
     }
   }
 }
