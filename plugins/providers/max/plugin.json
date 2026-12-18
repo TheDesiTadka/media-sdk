@@ -63,9 +63,9 @@
     ],
     "requires_referer": false,
     "navigation": {
-      "home": "/",
+      "home": "/latest-updates/",
       "search": "/search/{query}/",
-      "page": "/{page}/",
+      "page": "/latest-updates/{page}/",
       "categories": "/channels/"
     }
   }

@@ -64,9 +64,9 @@
     "requires_referer": false,
     "navigation": {
       "home": "/trending/",
-      "search": "/search?q={query}",
+      "search": "/search/?q={query}",
       "page": "/trending/{page}/",
-      "categories": "/categories/"
+      "categories": "/channels/"
     }
   }
 }
