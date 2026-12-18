@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.desimaals",
   "enabled": true,
-  "base_url": "https://www.desimaals.fun",
+  "base_url": "https://www.desimaals.cloud",
   "allowed_domains": [
     "desimaals.cloud",
     "desimaals.com",

@@ -1,8 +1,8 @@
 {
-  "item": "a.video, article, div.item, div.post",
-  "title": "h2.vtitle, a[title], h2, a",
-  "thumbnail": "a.video, img",
-  "thumbnail_attr": "data-bg, style",
+  "item": "a.video.lazy-bg, a.video, article",
+  "title": "a[title], .title, h2",
+  "thumbnail": "a.video.lazy-bg, img",
+  "thumbnail_attr": "data-bg, data-src, src",
   "detail_url": "a.video, a",
-  "duration": ".duration"
+  "duration": ".time.clock, .time, .duration"
 }

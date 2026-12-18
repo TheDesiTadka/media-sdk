@@ -1,8 +1,9 @@
 {
-  "primary_domain": "uncutmaza.movie",
+  "primary_domain": "uncutmaza.adult",
   "mirror_domains": [
     "uncutmaza.cc",
-    "uncutmaza.io"
+    "uncutmaza.io",
+    "uncutmaza.movie"
   ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L718-L759"
 }

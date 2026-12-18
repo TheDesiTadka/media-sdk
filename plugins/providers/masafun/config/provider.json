@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.masafun",
   "enabled": true,
-  "base_url": "https://masafun.art",
+  "base_url": "https://lalamasa.mobi",
   "allowed_domains": [
     "lalamasa.mobi",
     "masafun.art",

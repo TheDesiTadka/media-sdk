@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.desisex",
   "enabled": true,
-  "base_url": "https://desisex.site",
+  "base_url": "https://www.thedesisex.com",
   "allowed_domains": [
     "desisex.site",
     "thedesisex.com",

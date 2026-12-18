@@ -1,7 +1,7 @@
 {
-  "primary_domain": "masafun.art",
+  "primary_domain": "lalamasa.mobi",
   "mirror_domains": [
-    "lalamasa.mobi",
+    "masafun.art",
     "www.lalamasa.mobi"
   ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L675-L716"

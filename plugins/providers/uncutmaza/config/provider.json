@@ -1,8 +1,9 @@
 {
   "provider_id": "org.thedesitadka.provider.uncutmaza",
   "enabled": true,
-  "base_url": "https://uncutmaza.movie",
+  "base_url": "https://uncutmaza.adult",
   "allowed_domains": [
+    "uncutmaza.adult",
     "uncutmaza.cc",
     "uncutmaza.io",
     "uncutmaza.movie"

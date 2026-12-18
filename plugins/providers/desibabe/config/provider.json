@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.desibabe",
   "enabled": true,
-  "base_url": "https://desibabe.to",
+  "base_url": "https://desibabe.co",
   "allowed_domains": [
     "desibabe.co",
     "desibabe.net",

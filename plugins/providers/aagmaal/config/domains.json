@@ -1,10 +1,10 @@
 {
-  "primary_domain": "aagmaal.webcam",
+  "primary_domain": "aagmaal.tips",
   "mirror_domains": [
     "aagmaal.date",
     "aagmaal.dates",
     "aagmaal.run",
-    "aagmaal.tips"
+    "aagmaal.webcam"
   ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L329-L371"
 }

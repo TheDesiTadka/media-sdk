@@ -1,9 +1,9 @@
 {
-  "primary_domain": "www.fsiblogxx.com",
+  "primary_domain": "www.fsiblogmms.com",
   "mirror_domains": [
     "fsiblogmms.com",
     "fsiblogxx.com",
-    "www.fsiblogmms.com"
+    "www.fsiblogxx.com"
   ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L247-L286"
 }
