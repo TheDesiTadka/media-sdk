@@ -2,7 +2,7 @@
   "item": "article.thumb-block, article.video-preview-item, article",
   "title": "a[title], h2.entry-title a, h2 a",
   "thumbnail": "img.video-main-thumb, img",
-  "thumbnail_attr": "src",
+  "thumbnail_attr": "data-src, src",
   "detail_url": "a.video-preview-link, a[href*='kamababa'], a",
   "duration": ".duration"
 }
