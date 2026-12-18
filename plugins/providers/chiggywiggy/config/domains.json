@@ -1,8 +1,8 @@
 {
-  "primary_domain": "chiggywiggy.int.in",
+  "primary_domain": "chiggywiggy.com",
   "mirror_domains": [
     "chiggywiggy.cc",
-    "chiggywiggy.com"
+    "chiggywiggy.int.in"
   ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1206-L1246"
 }

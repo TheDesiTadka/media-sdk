@@ -1,5 +1,7 @@
 {
   "primary_domain": "desitales2.com",
-  "mirror_domains": [],
+  "mirror_domains": [
+    "www.desitales2.com"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888"
 }

@@ -3,7 +3,8 @@
   "enabled": true,
   "base_url": "https://desikahani2.net",
   "allowed_domains": [
-    "desikahani2.net"
+    "desikahani2.net",
+    "www.desikahani2.net"
   ],
   "content_types": [
     "video"

@@ -3,7 +3,9 @@
   "enabled": true,
   "base_url": "https://masafun.art",
   "allowed_domains": [
-    "masafun.art"
+    "lalamasa.mobi",
+    "masafun.art",
+    "www.lalamasa.mobi"
   ],
   "content_types": [
     "video"

@@ -3,7 +3,8 @@
   "enabled": true,
   "base_url": "https://desitales2.com",
   "allowed_domains": [
-    "desitales2.com"
+    "desitales2.com",
+    "www.desitales2.com"
   ],
   "content_types": [
     "video"

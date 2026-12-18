@@ -1,9 +1,10 @@
 {
   "provider_id": "org.thedesitadka.provider.hitmaal",
   "enabled": true,
-  "base_url": "https://hitmaal.io",
+  "base_url": "https://hitmaal.to",
   "allowed_domains": [
-    "hitmaal.io"
+    "hitmaal.io",
+    "hitmaal.to"
   ],
   "content_types": [
     "video"

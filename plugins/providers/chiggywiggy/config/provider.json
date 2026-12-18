@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.chiggywiggy",
   "enabled": true,
-  "base_url": "https://chiggywiggy.int.in",
+  "base_url": "https://chiggywiggy.com",
   "allowed_domains": [
     "chiggywiggy.cc",
     "chiggywiggy.com",

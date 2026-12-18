@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "endpoint": "/category/hot-web-series",
+  "endpoint": "/categories",
   "static_categories": [],
   "response_mapping": {
     "items": "a",

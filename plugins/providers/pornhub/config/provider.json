@@ -3,6 +3,8 @@
   "enabled": true,
   "base_url": "https://www.pornhub.com",
   "allowed_domains": [
+    "pornhub.com",
+    "pornhub.org",
     "www.pornhub.com",
     "www.pornhub.net",
     "www.pornhub.org"

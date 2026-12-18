@@ -4,7 +4,9 @@
   "base_url": "https://desisex.site",
   "allowed_domains": [
     "desisex.site",
-    "www.desisex.site"
+    "thedesisex.com",
+    "www.desisex.site",
+    "www.thedesisex.com"
   ],
   "content_types": [
     "video"

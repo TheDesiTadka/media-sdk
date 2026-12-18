@@ -3,7 +3,8 @@
   "enabled": true,
   "base_url": "https://masahub.net.im",
   "allowed_domains": [
-    "masahub.net.im"
+    "masahub.net.im",
+    "masahub.quest"
   ],
   "content_types": [
     "video"

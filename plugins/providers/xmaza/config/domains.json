@@ -1,5 +1,7 @@
 {
-  "primary_domain": "xmaza.xxx",
-  "mirror_domains": [],
+  "primary_domain": "xmaza.vc",
+  "mirror_domains": [
+    "xmaza.xxx"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L977-L1017"
 }

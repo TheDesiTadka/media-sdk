@@ -3,7 +3,8 @@
   "enabled": true,
   "base_url": "https://antarvasnabf.com",
   "allowed_domains": [
-    "antarvasnabf.com"
+    "antarvasnabf.com",
+    "www.antarvasnabf.com"
   ],
   "content_types": [
     "video"

@@ -1,9 +1,11 @@
 {
   "provider_id": "org.thedesitadka.provider.desigirlxx",
   "enabled": true,
-  "base_url": "https://desigirlxx.beer",
+  "base_url": "https://desigirlxx.asia",
   "allowed_domains": [
+    "desigirlxx.asia",
     "desigirlxx.beer",
+    "desigirlxx.tech",
     "www.desigirlxx.beer"
   ],
   "content_types": [

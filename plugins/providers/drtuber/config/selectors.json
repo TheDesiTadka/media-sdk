@@ -3,6 +3,6 @@
   "title": "a[title], img[alt], a.title",
   "thumbnail": "img.b-lazy, img[data-src], img",
   "thumbnail_attr": "data-src, src",
-  "detail_url": "a[href*='/video/']",
+  "detail_url": "a[href*='/video/'], a",
   "duration": "span.duration, strong.toolbar em, .time"
 }

@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "method": "GET",
-  "endpoint": "/searches",
+  "endpoint": "/searches.html",
   "min_query_length": 1,
   "query_parameters": {
-    "query": "s",
+    "query": "q",
     "page": "page"
   },
   "response_mapping": {

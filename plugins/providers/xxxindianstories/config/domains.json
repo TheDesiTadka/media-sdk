@@ -1,5 +1,7 @@
 {
   "primary_domain": "xxxindianstories.com",
-  "mirror_domains": [],
+  "mirror_domains": [
+    "www.xxxindianstories.com"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L934-L975"
 }

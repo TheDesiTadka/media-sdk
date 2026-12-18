@@ -1,8 +1,8 @@
 {
   "item": "a[href*='/post/']",
-  "title": "h3, img[alt]",
+  "title": "a[title], h2, .title, img[alt]",
   "thumbnail": "img",
   "thumbnail_attr": "src",
-  "detail_url": "this",
+  "detail_url": "a[href*='/post/'], a",
   "duration": ".duration"
 }

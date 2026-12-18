@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "method": "GET",
-  "endpoint": "/search/videos/{query}/{page}/",
+  "endpoint": "/search",
   "min_query_length": 1,
   "query_parameters": {
-    "query": "s",
+    "query": "search_query",
     "page": "page"
   },
   "response_mapping": {

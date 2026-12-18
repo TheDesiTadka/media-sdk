@@ -1,5 +1,7 @@
 {
   "primary_domain": "masahub.net.im",
-  "mirror_domains": [],
+  "mirror_domains": [
+    "masahub.quest"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3264-L3306"
 }

@@ -1,5 +1,7 @@
 {
   "primary_domain": "antarvasnabf.com",
-  "mirror_domains": [],
+  "mirror_domains": [
+    "www.antarvasnabf.com"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L546-L587"
 }

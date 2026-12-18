@@ -1,7 +1,7 @@
 {
   "provider_id": "org.thedesitadka.provider.aagmaal_com",
   "enabled": true,
-  "base_url": "https://aagmaal.com",
+  "base_url": "https://aagmaal.bz",
   "allowed_domains": [
     "aagmaal.bz",
     "aagmaal.com",
@@ -13,6 +13,7 @@
     "sohot.cyou",
     "webmaal.bz",
     "webmaal.info",
+    "www.aagmaal.com",
     "www.aagmaal.help"
   ],
   "content_types": [

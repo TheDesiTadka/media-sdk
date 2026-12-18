@@ -3,6 +3,7 @@
   "enabled": true,
   "base_url": "https://xxxindianstories.com",
   "allowed_domains": [
+    "www.xxxindianstories.com",
     "xxxindianstories.com"
   ],
   "content_types": [

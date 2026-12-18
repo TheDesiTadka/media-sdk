@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "endpoint": "/tags",
+  "endpoint": "/channels-index",
   "static_categories": [],
   "response_mapping": {
     "items": "a",

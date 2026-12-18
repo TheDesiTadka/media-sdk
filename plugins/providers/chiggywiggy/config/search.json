@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "method": "GET",
-  "endpoint": "/",
+  "endpoint": "/search/video/",
   "min_query_length": 1,
   "query_parameters": {
     "query": "s",

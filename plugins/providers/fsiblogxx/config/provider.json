@@ -3,7 +3,9 @@
   "enabled": true,
   "base_url": "https://www.fsiblogxx.com",
   "allowed_domains": [
+    "fsiblogmms.com",
     "fsiblogxx.com",
+    "www.fsiblogmms.com",
     "www.fsiblogxx.com"
   ],
   "content_types": [

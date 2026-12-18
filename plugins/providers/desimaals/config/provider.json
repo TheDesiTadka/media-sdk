@@ -3,10 +3,14 @@
   "enabled": true,
   "base_url": "https://www.desimaals.fun",
   "allowed_domains": [
+    "desimaals.cloud",
     "desimaals.com",
     "desimaals.fun",
+    "desimaals.pics",
+    "www.desimaals.cloud",
     "www.desimaals.com",
-    "www.desimaals.fun"
+    "www.desimaals.fun",
+    "www.desimaals.pics"
   ],
   "content_types": [
     "video"

@@ -1,5 +1,7 @@
 {
-  "primary_domain": "hitmaal.io",
-  "mirror_domains": [],
+  "primary_domain": "hitmaal.to",
+  "mirror_domains": [
+    "hitmaal.io"
+  ],
   "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L416-L457"
 }

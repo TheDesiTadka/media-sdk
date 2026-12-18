@@ -3,7 +3,7 @@
   "mode": "html_selector",
   "endpoint_template": "/{id}",
   "field_mapping": {
-    "title": "h1, h2.film-name, .film-info h1, .entry-title",
+    "title": "h1, h2.film-name, .film-info h1, .entry-title, meta[property='og:title'], h2",
     "description": ".film-desc, .film-description, p",
     "thumbnail_url": "meta[property='og:image'], img.thumb, img"
   }

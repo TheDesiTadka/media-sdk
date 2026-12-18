@@ -1,8 +1,9 @@
 {
   "provider_id": "org.thedesitadka.provider.xmaza",
   "enabled": true,
-  "base_url": "https://xmaza.xxx",
+  "base_url": "https://xmaza.vc",
   "allowed_domains": [
+    "xmaza.vc",
     "xmaza.xxx"
   ],
   "content_types": [
