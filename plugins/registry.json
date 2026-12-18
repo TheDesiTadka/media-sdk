@@ -842,17 +842,6 @@
       "status": "active"
     },
     {
-      "id": "org.thedesitadka.provider.cineapse",
-      "type": "provider",
-      "version": "1.0.0",
-      "spec_compatibility": "^1.0.0",
-      "manifest_path": "providers/cineapse/plugin.json",
-      "integrity": {
-        "sha256": "b2779082f71602f286fd9201f506312a541b038fa7887e3b134ff5a469b35366"
-      },
-      "status": "active"
-    },
-    {
       "id": "org.thedesitadka.provider.masahub",
       "type": "provider",
       "version": "1.0.0",

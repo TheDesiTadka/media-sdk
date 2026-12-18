@@ -1,7 +1,8 @@
 {
   "item": ".video-card, article, div.item, div.post",
-  "title": ".card-title, h2 a, .title, a[title], a",
+  "title": ".card-body h2 a, .card-body h2, h2.card-title, img[alt]",
   "thumbnail": "img.card-img-top, img",
   "thumbnail_attr": "data-src, src",
-  "detail_url": "a"
+  "detail_url": "a",
+  "duration": ".video-badge.right"
 }
