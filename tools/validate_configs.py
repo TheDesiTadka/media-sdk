@@ -20,6 +20,7 @@ CONFIG_KEY_TO_SCHEMA: Dict[str, str] = {
     "details": "details-config.schema.json",
     "pagination": "pagination-config.schema.json",
     "selectors": "selector-config.schema.json",
+    "universal": "universal-provider-config.schema.json",
     "source_resolver": "source-resolver-config.schema.json",
     "metadata": "metadata-config.schema.json",
     "playback_adapter": "playback-adapter-config.schema.json",

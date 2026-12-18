@@ -1,0 +1,331 @@
+{
+  "schema_version": "2.0.0",
+  "id": "livecamrips",
+  "name": "LiveCamRips",
+  "status": "active",
+  "section": "tubebox",
+  "type": "tube",
+  "family_id": "desi_family",
+  "languages": [
+    "en"
+  ],
+  "regions": [
+    "GLOBAL"
+  ],
+  "mature_rating": "18+",
+  "priority_weight": 50,
+  "domains": {
+    "primary": "https://livecamrips.to",
+    "canonical": "https://livecamrips.to",
+    "mirrors": [
+      "https://www.livecamrips.to"
+    ],
+    "allowed_domains": [
+      "livecamrips.to",
+      "www.livecamrips.to"
+    ],
+    "auto_upgrade_https": true,
+    "mirror_probe_timeout_ms": 5000
+  },
+  "network": {
+    "cf_challenge": true,
+    "age_gate_cookie": null,
+    "user_agent_profile": "desktop_chrome",
+    "referer_policy": "page_url",
+    "custom_headers": {},
+    "cookies": {},
+    "dns_preference": "system_with_doh_fallback",
+    "proxy_fallback_allowed": true,
+    "timeout_ms": 15000,
+    "max_response_bytes": 5242880,
+    "max_redirects": 5,
+    "retry_on_status": [
+      429,
+      502,
+      503,
+      504
+    ],
+    "rate_limit_rpm": 60,
+    "request_delay_ms": 150
+  },
+  "routes": {
+    "latest": {
+      "path": "/model/492550/V_Hot_Shila",
+      "method": "GET",
+      "response_type": "html"
+    },
+    "search": {
+      "enabled": true,
+      "method": "GET",
+      "template": "/search/{query}",
+      "query_param": "s",
+      "encode_spaces_as": "+",
+      "min_query_length": 1,
+      "supports_pagination": true,
+      "empty_indicators": [
+        "No videos found",
+        "Nothing found"
+      ]
+    },
+    "pagination": {
+      "mode": "slash_page",
+      "template": "/model/492550/V_Hot_Shila/{page}",
+      "start_page": 1,
+      "page_size": 20,
+      "max_pages": 200,
+      "next_link_css": "a[rel='next'], .pagination a.next",
+      "cursor_json_path": null,
+      "stop_on_duplicate_page": true
+    }
+  },
+  "card": {
+    "container_css": "div.jc-caption",
+    "fallback_container_css": [
+      "article",
+      "div.thumb-block",
+      "div.item",
+      "a[href]:has(img)"
+    ],
+    "exclude_css": [
+      "nav",
+      ".mega-menu",
+      ".nav-item",
+      ".page-item",
+      ".menu-item"
+    ],
+    "require_thumbnail": true,
+    "title": {
+      "sources": [
+        {
+          "css": "div.tm-text-gray",
+          "attr": "title, alt, text"
+        },
+        {
+          "css": "figcaption",
+          "attr": "title, alt, text"
+        },
+        {
+          "css": "a[href*='/model/']",
+          "attr": "title, alt, text"
+        },
+        {
+          "css": "a[href*='/video/']",
+          "attr": "title, alt, text"
+        },
+        {
+          "css": "a",
+          "attr": "title, alt, text"
+        }
+      ],
+      "slug_fallback": true,
+      "sanitize_whitespace": true,
+      "decode_html_entities": true,
+      "title_case": false,
+      "min_length": 3,
+      "regex_remove": [
+        "^\\d{1,2}:\\d{2}\\s*"
+      ],
+      "regex_replace": [],
+      "ignore_exact": [
+        "upload",
+        "back",
+        "next",
+        "previous",
+        "new",
+        "..."
+      ],
+      "ignore_prefixes": [
+        "go to page ",
+        "go to last page"
+      ]
+    },
+    "poster": {
+      "css": "img[data-src], img[src]",
+      "attrs": [
+        "src",
+        "data-webp",
+        "data-src",
+        "data-original",
+        "data-bg",
+        "poster",
+        "src"
+      ],
+      "css_background_image": true,
+      "skip_patterns": [
+        "loading.jpg",
+        "blank.gif",
+        "data:image",
+        "placeholder"
+      ],
+      "orientation": "landscape",
+      "aspect_ratio": "16:9",
+      "cache": true
+    },
+    "duration": {
+      "css": "figcaption span, span.tm-bg-dark, .tm-text-gray",
+      "attr": "text",
+      "regex": "(\\d{1,2}:\\d{2}(?::\\d{2})?)",
+      "format": "mm:ss"
+    },
+    "post_url": {
+      "css": "figure a[href*='/video/'], figure a[href*='/model/'], a[href*='/video/'], a[href*='/model/'], a",
+      "attr": "href",
+      "unwrap_param": "u",
+      "ignore_substrings": [
+        "/upload",
+        "/login",
+        "/dmca",
+        "/contact",
+        "/privacy"
+      ],
+      "dedupe_by": "url"
+    }
+  },
+  "json_listing": {
+    "enabled": false,
+    "items_path": "videos",
+    "id_field": "video_id",
+    "title_field": "title",
+    "thumb_path": null,
+    "thumb_url_template": null,
+    "detail_url_field": null,
+    "detail_url_template": null,
+    "total_pages_path": "total_pages"
+  },
+  "categories": {
+    "enabled": true,
+    "mode": "dynamic",
+    "endpoint": "/models",
+    "response_type": "html",
+    "container_css": "a",
+    "link_css": "a[href]",
+    "label_css": "a[title], a",
+    "url_template": null,
+    "exclude_path_patterns": [
+      "^/[a-z]{2}/categories/?$",
+      "/(?:channels|categories|tags)/\\d+/?$"
+    ],
+    "exclude_labels": [
+      "Categories",
+      "Tags",
+      "Next",
+      "Back",
+      "Channels"
+    ],
+    "has_pagination": true,
+    "static_list": []
+  },
+  "taxonomy": {
+    "tags": {
+      "enabled": false,
+      "endpoint": null,
+      "url_template": null,
+      "has_pagination": true
+    },
+    "channels": {
+      "enabled": false,
+      "endpoint": null,
+      "has_pagination": true
+    },
+    "actors": {
+      "enabled": false,
+      "endpoint": null,
+      "has_pagination": false
+    },
+    "common_mapping": {}
+  },
+  "detail": {
+    "response_type": "html",
+    "title_css": [
+      "h1"
+    ],
+    "description_css": [
+      "meta[property='og:description']",
+      "meta[name='description']"
+    ],
+    "poster_css": [
+      "meta[property='og:image']",
+      "video[poster]"
+    ],
+    "json_ld_enabled": true,
+    "og_meta_fallback": true
+  },
+  "media": {
+    "supported_formats": [
+      "mp4",
+      "hls"
+    ],
+    "playback_supported": false,
+    "download_supported": true,
+    "extractors_order": [
+      "html5_source_tag",
+      "direct_url_regex",
+      "iframe_embed"
+    ],
+    "template_endpoint": {
+      "enabled": false,
+      "id_regex": "(\\d{6,})",
+      "endpoint_template": null,
+      "base_url": null
+    },
+    "json_script_regex": {
+      "enabled": false,
+      "script_block_regex": null,
+      "quality_url_regex": null
+    },
+    "html5_source_tag": {
+      "video_css": "video",
+      "source_css": "video source, video",
+      "src_attr": "src",
+      "type_attr": "type"
+    },
+    "direct_url_regex": {
+      "patterns": [
+        "(?:https?:)?//[^\\s\"'<>\\\\]+\\.(?:m3u8|mpd|mp4|webm)(?:\\?[^\\s\"'<>\\\\]*)?"
+      ],
+      "ignore_patterns": [
+        "(?:/|_|-)(?:preview|trailer)(?:\\d+p)?\\.mp4"
+      ]
+    },
+    "iframe_embed": {
+      "css": "iframe[src], iframe[data-src], iframe[data-lazy-src]",
+      "attrs": [
+        "src",
+        "data-src",
+        "data-lazy-src"
+      ],
+      "allow_same_origin": true,
+      "ad_host_blocklist": [
+        "googletagmanager.com",
+        "magsrv.com",
+        "adtng.com",
+        "doubleclick.net"
+      ],
+      "resolver_plugins": []
+    },
+    "quality_mapping": {
+      "regex": "(2160|1080|720|480|360|240)p?",
+      "default_label": "auto",
+      "preferred_order": [
+        "1080p",
+        "720p",
+        "480p",
+        "360p",
+        "auto"
+      ]
+    },
+    "stream_headers": {
+      "Referer": "https://livecamrips.to/"
+    },
+    "requires_page_referer": true
+  },
+  "verification": {
+    "verified_status": "CF_CHALLENGE",
+    "last_verified_at": "2026-12-18",
+    "min_home_items": 0,
+    "min_categories": 1,
+    "expect_thumbnails": true,
+    "expect_playable_stream": false,
+    "notes": "Cloudflare interactive verification (HTTP 403 CF-Ray TEZ)"
+  }
+}

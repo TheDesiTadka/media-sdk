@@ -24,7 +24,8 @@
     "search": "config/search.json",
     "details": "config/details.json",
     "pagination": "config/pagination.json",
-    "selectors": "config/selectors.json"
+    "selectors": "config/selectors.json",
+    "universal": "config/universal.json"
   },
   "dependencies": [],
   "permissions": [

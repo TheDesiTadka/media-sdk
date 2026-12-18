@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/universal-provider-config.schema.json",
+  "title": "Universal Provider Configuration v2.0.0",
+  "description": "Complete declarative per-provider configuration covering domains, network, routes, card extraction, JSON listing, categories, taxonomy, detail extraction, media resolution, and verification status.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "status",
+    "section",
+    "type",
+    "domains",
+    "network",
+    "routes",
+    "card",
+    "json_listing",
+    "categories",
+    "taxonomy",
+    "detail",
+    "media",
+    "verification"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.0.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,98}[a-z0-9]$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "status": { "type": "string", "enum": ["active", "experimental", "deprecated", "disabled"] },
+    "section": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "type": { "type": "string", "enum": ["tube", "ott", "story", "movie", "api"] },
+    "family_id": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "languages": { "type": "array", "items": { "type": "string", "minLength": 2, "maxLength": 16 } },
+    "regions": { "type": "array", "items": { "type": "string", "minLength": 2, "maxLength": 16 } },
+    "mature_rating": { "type": "string", "maxLength": 16 },
+    "priority_weight": { "type": "integer", "minimum": 0, "maximum": 1000 },
+    "domains": {
+      "type": "object",
+      "required": ["primary", "canonical", "mirrors", "allowed_domains"],
+      "additionalProperties": false,
+      "properties": {
+        "primary": { "type": "string", "pattern": "^https://[^\\s/$.?#].[^\\s]*$" },
+        "canonical": { "type": "string", "pattern": "^https://[^\\s/$.?#].[^\\s]*$" },
+        "mirrors": { "type": "array", "items": { "type": "string" } },
+        "allowed_domains": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "auto_upgrade_https": { "type": "boolean" },
+        "mirror_probe_timeout_ms": { "type": "integer", "minimum": 500, "maximum": 30000 }
+      }
+    },
+    "network": {
+      "type": "object",
+      "required": ["cf_challenge", "referer_policy", "timeout_ms", "max_response_bytes", "max_redirects"],
+      "additionalProperties": false,
+      "properties": {
+        "cf_challenge": { "type": "boolean" },
+        "age_gate_cookie": { "type": ["string", "null"] },
+        "user_agent_profile": { "type": "string" },
+        "referer_policy": { "type": "string", "enum": ["origin", "page_url", "none"] },
+        "custom_headers": { "type": "object", "additionalProperties": { "type": "string" } },
+        "cookies": { "type": "object", "additionalProperties": { "type": "string" } },
+        "dns_preference": { "type": "string" },
+        "proxy_fallback_allowed": { "type": "boolean" },
+        "timeout_ms": { "type": "integer", "minimum": 1000, "maximum": 60000 },
+        "max_response_bytes": { "type": "integer", "minimum": 1024, "maximum": 52428800 },
+        "max_redirects": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "retry_on_status": { "type": "array", "items": { "type": "integer" } },
+        "rate_limit_rpm": { "type": "integer", "minimum": 1, "maximum": 6000 },
+        "request_delay_ms": { "type": "integer", "minimum": 0, "maximum": 10000 }
+      }
+    },
+    "routes": {
+      "type": "object",
+      "required": ["latest", "search", "pagination"],
+      "additionalProperties": false,
+      "properties": {
+        "latest": {
+          "type": "object",
+          "required": ["path", "method", "response_type"],
+          "additionalProperties": false,
+          "properties": {
+            "path": { "type": "string", "minLength": 1 },
+            "method": { "type": "string", "enum": ["GET", "POST"] },
+            "response_type": { "type": "string", "enum": ["html", "json"] }
+          }
+        },
+        "trending": { "type": "object" },
+        "popular": { "type": "object" },
+        "search": {
+          "type": "object",
+          "required": ["enabled", "method", "template"],
+          "additionalProperties": false,
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "method": { "type": "string", "enum": ["GET", "POST"] },
+            "template": { "type": ["string", "null"] },
+            "query_param": { "type": ["string", "null"] },
+            "encode_spaces_as": { "type": "string" },
+            "min_query_length": { "type": "integer", "minimum": 1 },
+            "supports_pagination": { "type": "boolean" },
+            "empty_indicators": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "pagination": {
+          "type": "object",
+          "required": ["mode", "template", "start_page"],
+          "additionalProperties": false,
+          "properties": {
+            "mode": { "type": "string", "enum": ["path_page", "query_param", "offset_48", "slash_page", "cursor", "none"] },
+            "template": { "type": ["string", "null"] },
+            "start_page": { "type": "integer", "minimum": 0 },
+            "page_size": { "type": "integer", "minimum": 1 },
+            "max_pages": { "type": "integer", "minimum": 1 },
+            "next_link_css": { "type": ["string", "null"] },
+            "cursor_json_path": { "type": ["string", "null"] },
+            "stop_on_duplicate_page": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "card": {
+      "type": "object",
+      "required": ["container_css", "exclude_css", "require_thumbnail", "title", "poster", "post_url"],
+      "additionalProperties": false,
+      "properties": {
+        "container_css": { "type": "string", "minLength": 1 },
+        "fallback_container_css": { "type": "array", "items": { "type": "string" } },
+        "exclude_css": { "type": "array", "items": { "type": "string" } },
+        "require_thumbnail": { "type": "boolean" },
+        "title": { "type": "object" },
+        "poster": { "type": "object" },
+        "preview_clip": { "type": ["object", "null"] },
+        "duration": { "type": ["object", "null"] },
+        "views": { "type": ["object", "null"] },
+        "rating": { "type": ["object", "null"] },
+        "quality_badge": { "type": ["object", "null"] },
+        "published_at": { "type": ["object", "null"] },
+        "post_url": { "type": "object" }
+      }
+    },
+    "json_listing": {
+      "type": "object",
+      "required": ["enabled"],
+      "additionalProperties": true,
+      "properties": { "enabled": { "type": "boolean" } }
+    },
+    "categories": {
+      "type": "object",
+      "required": ["enabled", "mode"],
+      "additionalProperties": true,
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "mode": { "type": "string", "enum": ["dynamic", "static", "hybrid", "unsupported"] }
+      }
+    },
+    "taxonomy": {
+      "type": "object",
+      "required": ["tags", "channels", "actors", "common_mapping"],
+      "additionalProperties": false,
+      "properties": {
+        "tags": { "type": "object" },
+        "channels": { "type": "object" },
+        "actors": { "type": "object" },
+        "common_mapping": { "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "detail": {
+      "type": "object",
+      "required": ["response_type", "title_css", "description_css"],
+      "additionalProperties": true,
+      "properties": {
+        "response_type": { "type": "string", "enum": ["html", "json"] },
+        "title_css": { "type": "array", "items": { "type": "string" } },
+        "description_css": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": ["supported_formats", "playback_supported", "download_supported", "extractors_order"],
+      "additionalProperties": true,
+      "properties": {
+        "supported_formats": { "type": "array", "items": { "type": "string" } },
+        "playback_supported": { "type": "boolean" },
+        "download_supported": { "type": "boolean" },
+        "extractors_order": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["verified_status", "last_verified_at"],
+      "additionalProperties": false,
+      "properties": {
+        "verified_status": {
+          "type": "string",
+          "enum": ["WORKING", "PARTIAL", "CF_CHALLENGE", "GEO_BLOCKED", "TLS_ERROR", "UNREACHABLE", "UNVERIFIED"]
+        },
+        "last_verified_at": { "type": "string", "minLength": 8 },
+        "min_home_items": { "type": "integer", "minimum": 0 },
+        "min_categories": { "type": "integer", "minimum": 0 },
+        "expect_thumbnails": { "type": "boolean" },
+        "expect_playable_stream": { "type": "boolean" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}
