@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "lalamasa",
     "family_id": "masa_network_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2148-L2189"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2148-L2189",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

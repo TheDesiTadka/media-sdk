@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "uncutmaza",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L718-L759"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L718-L759",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

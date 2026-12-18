@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "desisex",
     "family_id": "direct_cdn_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L589-L630"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L589-L630",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "netfapx",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1632-L1673"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1632-L1673",
+    "section": "ebox",
+    "ums_category_id": "english_panu"
   }
 }

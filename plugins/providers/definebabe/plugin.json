@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "definebabe",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2963-L3004"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2963-L3004",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

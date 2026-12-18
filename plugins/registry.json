@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "revision": 2,
+  "revision": 3,
   "generated_at": "2026-12-16T14:30:00Z",
   "expires_at": "2027-12-16T14:30:00Z",
   "signature": null,
@@ -67,7 +67,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/kamababa1/plugin.json",
       "integrity": {
-        "sha256": "18be0997b5e2aeb1a5568243e759278f2044c1a13e9e3dc6e39686f7cd8b66c5"
+        "sha256": "2407becc9b172891161aedfad2b8319fa12287065ca37e13a88fa6538dc9b369"
       },
       "status": "active"
     },
@@ -78,7 +78,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/masa49/plugin.json",
       "integrity": {
-        "sha256": "ba0f68d0f474619d00c09a361d0091460f030b3682bdf5ead51f957cd200c9bc"
+        "sha256": "76f2fa6c86924d393d3cb4e9de6676f42d92855faeca67221f6b4a97f4f16058"
       },
       "status": "active"
     },
@@ -89,7 +89,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/fsiblogxx/plugin.json",
       "integrity": {
-        "sha256": "b6507e50ad9f27c5ad25efcd01d2ef1c85aec9ac918afeab7b1d9d5621faf43b"
+        "sha256": "2b841abc429411dcf07179eb62f091c810ba597a912122ca504f0b548b150b1d"
       },
       "status": "active"
     },
@@ -100,7 +100,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/masahub2/plugin.json",
       "integrity": {
-        "sha256": "91a375ef8ff7025cc715e902970770b2479e7f5a935fa74b1e15a490d248701d"
+        "sha256": "9446c7f60e16e5584cf4dc6022d023883c10319f8fd2971386fa421536e38b59"
       },
       "status": "active"
     },
@@ -111,7 +111,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/aagmaal/plugin.json",
       "integrity": {
-        "sha256": "b91fe84222d97d0e8f04d278aa9596d5a540a9f4713fc752c6415c25214cfde5"
+        "sha256": "5788556c9ff8c8b8df2364f00ca7ff0adcaaa40c869d9261c39b546dcb9cd5b7"
       },
       "status": "active"
     },
@@ -122,7 +122,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/fry99/plugin.json",
       "integrity": {
-        "sha256": "c9f377a0ba9b55bff0f94e8cf24c527e61abf2135b64d61451114e6c362747ca"
+        "sha256": "283c8fc377c19129f5ebdf965de23186f6f797a1c60172983775d7e4738b7ef5"
       },
       "status": "active"
     },
@@ -133,7 +133,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/hitmaal/plugin.json",
       "integrity": {
-        "sha256": "45e714540228785edaf836134aa4711e3f8aae2350597a3c67b4109dd95f2986"
+        "sha256": "5e94f0fd64b3040380a948a82a02612a81b0bb296a8f9c440d92da996feb4bd8"
       },
       "status": "active"
     },
@@ -144,7 +144,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/webxseries/plugin.json",
       "integrity": {
-        "sha256": "13647983ad987e9cb914b8ce05c9dac27447e1dbf4251019ba73bf0df1703e9e"
+        "sha256": "8a671f661c16f1f8ce24fd1d0547cef73b965cb9d90b2c5ffdf89a38e6d3b748"
       },
       "status": "active"
     },
@@ -155,7 +155,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desibf/plugin.json",
       "integrity": {
-        "sha256": "23ddada64641d0752a7c8988f34009eacea8d9dcb267a40997e7a571a7af4f48"
+        "sha256": "960f731fcb2b03c9304d4020e49af40343ada95214844c919aafb286bf40631c"
       },
       "status": "active"
     },
@@ -166,7 +166,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/antarvasnabf/plugin.json",
       "integrity": {
-        "sha256": "85a83761be0dba7ebaa59c478eced1ab14a5035f6319b461f548db90a5125aba"
+        "sha256": "3f807c7809ac000508c88680e00545b6d8be6b0d4285cc1cc26b12350f8bd5ec"
       },
       "status": "active"
     },
@@ -177,7 +177,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desisex/plugin.json",
       "integrity": {
-        "sha256": "75dc81e6e08816d4e1f1ddbb37cbe42b3a8a300cdd7fe20fc4d254c9f386250b"
+        "sha256": "e684b231bf29dfc8d409b078e88b58bbe2f442f7db91638995e5933d4e3d7e3d"
       },
       "status": "active"
     },
@@ -188,7 +188,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/ixiporn/plugin.json",
       "integrity": {
-        "sha256": "b7a5d05f32609e31fb6fb2ff96538801ec9196bda0ff9a06858b706719d095a1"
+        "sha256": "3a8a7ba7f971f7ce35a3ad26c5ae72310d554a7a104c01c35aa264f494b017c7"
       },
       "status": "active"
     },
@@ -199,7 +199,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/masafun/plugin.json",
       "integrity": {
-        "sha256": "2c8d4aea703692674a912ecae26e0542edab1354c0faad3ba4b88d07a78b7e9b"
+        "sha256": "d7fcbadd670b12c6a0399a4c86ae506f4e2538579ed97468e73522e3843bedea"
       },
       "status": "active"
     },
@@ -210,7 +210,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/uncutmaza/plugin.json",
       "integrity": {
-        "sha256": "70cf9e8b7c172f7f14a68a50f31d3ebe9088b3a9d6633b777047e0acc8f4f9bd"
+        "sha256": "1a7c5ea3ee7ffcc2b9cbfc2f9d920c32951488fa58ba5da05e73d759feecbb28"
       },
       "status": "active"
     },
@@ -221,7 +221,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/wowuncut/plugin.json",
       "integrity": {
-        "sha256": "bee59865fec51a423c5e91603a56df5c9c00e15d5c9299d226b25a7475147e27"
+        "sha256": "9dc533fef3626690e76b1b8afeab27287992120c12f5f8de0c329ea7cb103f2d"
       },
       "status": "active"
     },
@@ -232,7 +232,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desikahani2/plugin.json",
       "integrity": {
-        "sha256": "8ee16ff592e3f04de4e9b577b57a88b3ef460b09231050ed016453032a8a0301"
+        "sha256": "3b90ec77512004ef6b3d7c1cbf1e66cd3863ef9636af66e6a4d18021ad5d9cef"
       },
       "status": "active"
     },
@@ -243,7 +243,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desitales2/plugin.json",
       "integrity": {
-        "sha256": "79b73ef63f0356ff04acc53374b83601feb8f5feb586d66155f8153c5501d8a7"
+        "sha256": "823129ac682de10d111d558f59dd552f26edf587d0945c5bc9bc50cdd6a5a20e"
       },
       "status": "active"
     },
@@ -254,7 +254,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/indiansexstories3/plugin.json",
       "integrity": {
-        "sha256": "7d5d35f32617907cf0d9daebcffc03154d64f356edf8f7213deb0ce5f08d72ab"
+        "sha256": "0220998d1bbc6b4457befd3bdade31a526c6f27eb24f51dbcd296cc76574007a"
       },
       "status": "active"
     },
@@ -265,7 +265,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/xxxindianstories/plugin.json",
       "integrity": {
-        "sha256": "4dc854b0ab8941f2dc389d313ddcc6dd7ab3330ecc617361870a6b84d090e067"
+        "sha256": "bf74e352a0ea73e4ffd6bb4df93bf0f47cf906a2a85c7ed8a32c17591107c54c"
       },
       "status": "active"
     },
@@ -276,7 +276,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/xmaza/plugin.json",
       "integrity": {
-        "sha256": "1c3d2eee9de6db9563b988ffa63c8b7136644b0ee537f3aa3725e073a5405f85"
+        "sha256": "ef53e2d5dafdd74b31da5865d852acfa423553480eaaa2437bebe7a16d9a9ccc"
       },
       "status": "active"
     },
@@ -287,7 +287,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/xnxx/plugin.json",
       "integrity": {
-        "sha256": "25adce5fb743bc0a04873e23cdb1011eae34e1e3594c35b05f087cbfcf44d1c4"
+        "sha256": "12d66de13b2abc3fdd7ddd11b879bc556ac3ad09f0dbef5ab655c8109b3e6ff3"
       },
       "status": "active"
     },
@@ -298,7 +298,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/xvideos/plugin.json",
       "integrity": {
-        "sha256": "532f8e145de7258d1888e70085072c721ad1cccd5d11550e473cd1e39c03d8fe"
+        "sha256": "b026ac53689d15ab51c47c3ca75d103c81d442bf9ad1e34dab759be986ef7076"
       },
       "status": "active"
     },
@@ -309,7 +309,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/aagmaal_com/plugin.json",
       "integrity": {
-        "sha256": "4af28b231e9e4e83e73161dab64298521a736ecd16fd656c7b0cccecb354500e"
+        "sha256": "297b483c29e55213d56ac0a67b166035fe4b98b7f7c9bf2001dd80b2ea5686f2"
       },
       "status": "active"
     },
@@ -320,7 +320,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/bmaal/plugin.json",
       "integrity": {
-        "sha256": "0c1daea2153f3e7a2f8ac7235f2ebcecd71765b3ef92365ff7fe1f559df0d4a6"
+        "sha256": "9c7654a9446fe1e37c6164f54fa81035511f62fd95da34db3d65724af2a2830a"
       },
       "status": "active"
     },
@@ -331,7 +331,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/chiggywiggy/plugin.json",
       "integrity": {
-        "sha256": "3c9a023b17dfb9dbf1bffcb027ada96c0d2c5aa3888ad2bf8bdf3e023b1ec82f"
+        "sha256": "df5208c912b58d2a07cdc1d557272786d987b2e6742a1022ed49af70247ca30c"
       },
       "status": "active"
     },
@@ -342,7 +342,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desibabe/plugin.json",
       "integrity": {
-        "sha256": "a11c6386b7873c6c2466e7ba9130cd10ae78357d93816928f0f3b2d0dda14a02"
+        "sha256": "0f5e855205252a6bebbe46ba29709a6baa7d07a30766c18a67ed7a0c28c1c55e"
       },
       "status": "active"
     },
@@ -353,7 +353,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desigirlxx/plugin.json",
       "integrity": {
-        "sha256": "f846015cc629e3a7de91e883d1ea933ca3769bb3315b4cb2e934d3e969d3575c"
+        "sha256": "a538b9c9c189c9faf8c8bed6a1579fd33df3da2fabdc508655161f4a15368455"
       },
       "status": "active"
     },
@@ -364,7 +364,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desimaals/plugin.json",
       "integrity": {
-        "sha256": "23e9594a8006c54653a57d67ed0baa3c2643472cf1a8a732356688fc4d7948f5"
+        "sha256": "d49dfbb0199ec5befb037d491da6ecb4cb9af4e54620abcc8db94a92139598e2"
       },
       "status": "active"
     },
@@ -375,7 +375,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/desivideo/plugin.json",
       "integrity": {
-        "sha256": "a1741b807838ca22ef64e5bb83dc67815fc19dc73feddaabf8e4b6e95778f1ba"
+        "sha256": "c40a0ac423b82723eb35d0181f07897c968d26a4ca7eaee6afcea1ed58d4b879"
       },
       "status": "active"
     },
@@ -386,7 +386,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/brazzpw/plugin.json",
       "integrity": {
-        "sha256": "b723ccc8bd008110cce8bc360d97f0b4c5bedb6565356307e3ddfaa7fc584a8d"
+        "sha256": "60065d695ade62d72c50c73b614fcbf521c5690f10e5906a9a9c02d2efa41fdc"
       },
       "status": "active"
     },
@@ -397,7 +397,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/fpo/plugin.json",
       "integrity": {
-        "sha256": "b44089f31cfc0339dcae2a995f14cffb0e9572e690b4875e38e465cad9c9d7fd"
+        "sha256": "f9802f2a7376832604028177e90433ab731404fa986ec16825aa4bdee8cc7f02"
       },
       "status": "active"
     },
@@ -408,7 +408,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/hello/plugin.json",
       "integrity": {
-        "sha256": "5f28747edf41bcecb6258465f7a9ddeb93415b74f2e7e45a40bc6a63756e2fd8"
+        "sha256": "5300d69f8f08f83e321363203693aa45f8de08ce7996a01dfb5dd3e41033747f"
       },
       "status": "active"
     },
@@ -419,7 +419,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/hqporner/plugin.json",
       "integrity": {
-        "sha256": "cfdaf76c5cd29dba2fb0dfaf1f50894f9a632fbc00d6f412a2eb1de4ec57f80d"
+        "sha256": "682bce39fe05ad1e294b8408bec69273b8d367fb1996f7f7c7f08845fc28aca6"
       },
       "status": "active"
     },
@@ -430,7 +430,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/max/plugin.json",
       "integrity": {
-        "sha256": "64121486386a6203a7c0f4500147a88f7f44555625260206de26f73fdd06d4e5"
+        "sha256": "9c6a4766fb4d1d9c7441a7fa94a1c3999c5d96801947b404d0f70601c609dcb6"
       },
       "status": "active"
     },
@@ -441,7 +441,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/netfapx/plugin.json",
       "integrity": {
-        "sha256": "b180e288249e207d1908495c0a757181f4648b8c0b385f6aeb3fd35178d21600"
+        "sha256": "bce41fb46aada16a3a8eea09e50e62d259c7b6fe75843625133770fa84218d82"
       },
       "status": "active"
     },
@@ -452,7 +452,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/ok_porn/plugin.json",
       "integrity": {
-        "sha256": "2de884d7273e5ab33fdce7769ec359b2f0ef1aab284c3baef8187f4b0c3ae6f4"
+        "sha256": "fa63bc3baed0213231892d8c8f7f212b01b865483a999c9d12f91f58c7a9d15e"
       },
       "status": "active"
     },
@@ -463,7 +463,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/ok_xxx/plugin.json",
       "integrity": {
-        "sha256": "a04abd4455901b29864ebf11b90cd729915b1fbd2e21b3291db61076cab7de49"
+        "sha256": "bdb5e13ce113b3dd5804f5d2092b2de6db1571741ecc6fdd061ca5a36be0ba6c"
       },
       "status": "active"
     },
@@ -474,7 +474,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/perfectgirls/plugin.json",
       "integrity": {
-        "sha256": "b4bc3ddd9d7d62090492496526050d00ffb3ba44f829ba77528a352458f743bd"
+        "sha256": "ebc3b5aba48448d8159572fe60740b2b57ce56be7f9945470946b960fba0d308"
       },
       "status": "active"
     },
@@ -485,7 +485,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/porn4days/plugin.json",
       "integrity": {
-        "sha256": "392a97c562bf3bd7ad4f360704c7d285b96ff02581bda998cd23a0c63ba8e021"
+        "sha256": "d9f4a24430cf19ea1c418d8a2aa40a6d5ffdd3b58af05c36d86d2c83f5894391"
       },
       "status": "active"
     },
@@ -496,7 +496,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornhat/plugin.json",
       "integrity": {
-        "sha256": "7e227181cc60e82999efdda2075922626c8ea86b262f4730f0707f9faf5404fb"
+        "sha256": "b0801506fde3f578461b0a791c45e64c3270e2729cd882af60bfcb9f61f0bd2f"
       },
       "status": "active"
     },
@@ -507,7 +507,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornhd4k/plugin.json",
       "integrity": {
-        "sha256": "277d1801e0636a8880abe4049b379dc4786ee28ec011a4616c3f91d432fe3e14"
+        "sha256": "897c32cb16fd9c451c6e6de863a6e9764c31e371a2d5c790506529f389022dae"
       },
       "status": "active"
     },
@@ -518,7 +518,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornhouse/plugin.json",
       "integrity": {
-        "sha256": "320ee4d05239c9fd245399843eb128804d83dc90cacb3dba1a3823c9a98c69a4"
+        "sha256": "1ac2eeb6c57d2b5323825eece8a3584d9f04b54618ce1a48ef42bcc8baf8b8f1"
       },
       "status": "active"
     },
@@ -529,7 +529,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornmz/plugin.json",
       "integrity": {
-        "sha256": "c642d691d8a453e3d5e826db84e4657d7bb4fdf5b8c72ba627a8070d20856a02"
+        "sha256": "3814e3da92eb2df74b3663a08aa2f9cbaef39a8e6cfd6a119a34642e5a0d8c0c"
       },
       "status": "active"
     },
@@ -540,7 +540,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornstars_tube/plugin.json",
       "integrity": {
-        "sha256": "b135885c1246fa25543a7c9e732facaef6511085ff084c947a15aad34887a966"
+        "sha256": "7d9a1fd5808e27cd3aa1b4ac115a46af3165d7d2f1b71c68f5ab7cd3f819333d"
       },
       "status": "active"
     },
@@ -551,7 +551,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/sxyprn/plugin.json",
       "integrity": {
-        "sha256": "a19d870df4af59021237feedc6a54945de9b960cff226997e60caad5ae56e9ad"
+        "sha256": "8f1cd3654ff86cf42ccc54e88822b1c7bfbdf9045de65d82d7ef282931e1f98b"
       },
       "status": "active"
     },
@@ -562,7 +562,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/watchxxxfree/plugin.json",
       "integrity": {
-        "sha256": "38cbd163bdf69860851ec0f6b0fb061979f8bd9623763d2d4613ed65abdd28f7"
+        "sha256": "1e15045ce91115ff8b63a784927e708f9a3c455fb1a57a62fa1733233cf96c08"
       },
       "status": "active"
     },
@@ -573,7 +573,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/lalamasa/plugin.json",
       "integrity": {
-        "sha256": "95a55d1304c140ded94a4e730cfa3bb3b9c97b707c196d5293c3815429a94d1f"
+        "sha256": "26d48bfcf75b392e88d4c393555629a9c463dbef59a011c94427fb24b08dc737"
       },
       "status": "active"
     },
@@ -584,7 +584,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/watchoerotic/plugin.json",
       "integrity": {
-        "sha256": "8bd346e8a3dd25f985a321be036a2e1528520ac5ee7d6b78d3385199c0a04571"
+        "sha256": "a5ef55f3f41b8b837e366baac50907c5cfcfc0016f6e7e404ebfdcbb5bcc520d"
       },
       "status": "active"
     },
@@ -595,18 +595,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/prmovies/plugin.json",
       "integrity": {
-        "sha256": "2db101d2bea512b21d07a9176636118ef4bb79bfa40ed262dd37f002b1edac7d"
-      },
-      "status": "active"
-    },
-    {
-      "id": "org.thedesitadka.provider.prmovies_church",
-      "type": "provider",
-      "version": "1.0.0",
-      "spec_compatibility": "^1.0.0",
-      "manifest_path": "providers/prmovies_church/plugin.json",
-      "integrity": {
-        "sha256": "0daacec564b375975e63a33ac581b722c5386f030a03569cc8ca4c170730caff"
+        "sha256": "4e591dd5b5439efa48e1295058e8a870b096709ffe2590090ba9f8bb014fd0b6"
       },
       "status": "active"
     },
@@ -617,7 +606,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornhub/plugin.json",
       "integrity": {
-        "sha256": "ed8f89982e8baba8b9522e00a1c8c785c3926b7466415474f22997d5277007d5"
+        "sha256": "631c7f0c258a7f7a7ec3721a929d9675f73be5b252a23e1b50f75a9b88cab036"
       },
       "status": "active"
     },
@@ -628,7 +617,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/xhamster/plugin.json",
       "integrity": {
-        "sha256": "1cd340c2112571fbcb8bf06e91f764c14cd6b6c725fa3771d0810bfadb0bc375"
+        "sha256": "c02f229077ef2ebfd8b11ed2cd625aafcbdee382815f03857bd7f4cdf6c268eb"
       },
       "status": "active"
     },
@@ -639,7 +628,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/redtube/plugin.json",
       "integrity": {
-        "sha256": "2100a4d2a68cc085816eaa81154763cd38fe945b2aeb61d3d7158e77da5cbedd"
+        "sha256": "0fe83fdeadb0e311576c6193ed2b23de3ec03b587899a0ca1b9580d4286798fb"
       },
       "status": "active"
     },
@@ -650,7 +639,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/youporn/plugin.json",
       "integrity": {
-        "sha256": "3adb3fba3cc406a408cc48e8251dfaf32975f2ea1152e35e80d83ff0061831a0"
+        "sha256": "71b58ca6ad0e88732905e8063d88bf257981f5a916e81a28397d0d1111d704f7"
       },
       "status": "active"
     },
@@ -661,7 +650,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/tube8/plugin.json",
       "integrity": {
-        "sha256": "508b63916aaa732cc8a32f4a215cd44a3ff46f42040950fe092cd93ad3224380"
+        "sha256": "6d638cae3ccb5ab9eb77bc474ae71197f058040811b6758fe8e93a4e1f175f7b"
       },
       "status": "active"
     },
@@ -672,7 +661,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/freeonestube/plugin.json",
       "integrity": {
-        "sha256": "6dcf68caac509dcb93ca1cca9c127c9a5f01f28177a38820dc4eaa326c6da88b"
+        "sha256": "1973bc13fbe0ddb902c87d7cc16b533d7b4b66fc8464f3be5cea22db51530cd8"
       },
       "status": "active"
     },
@@ -683,7 +672,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/spankbang/plugin.json",
       "integrity": {
-        "sha256": "7abc2eb55ac6501049f21af0983b26a802a8c6661e2271f98662ec5f0c2d4c8b"
+        "sha256": "822836ae5f272a754c45fa62fdb4c6563fb3f779a8e92fa0c7d71f4a39aeb147"
       },
       "status": "active"
     },
@@ -694,7 +683,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/tnaflix/plugin.json",
       "integrity": {
-        "sha256": "378b78f18013df31d4e5a9bc14c94035378a61288b226f67df400d77920a68dd"
+        "sha256": "c2a2f4629302976a4b1303dd02cf15a51bc1922cb28b390502470fb9425825e8"
       },
       "status": "active"
     },
@@ -705,7 +694,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/empflix/plugin.json",
       "integrity": {
-        "sha256": "961a904a45cbf056def34e9ce5d78490cad0b7f4f926b7088e9b68e262f36874"
+        "sha256": "6e25b1a5ec44da1ee606bec6c4b1761b8c1ba89591385ed18406e5c81472a839"
       },
       "status": "active"
     },
@@ -716,7 +705,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/beeg/plugin.json",
       "integrity": {
-        "sha256": "a5715ce0d7817ceb9c091bad4e6fb69342e021bbb17a73cbcf5448400e234132"
+        "sha256": "30db7259db7786f1c8f557141dd616125c02e5719985005384ad176011727052"
       },
       "status": "active"
     },
@@ -727,7 +716,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/youjizz/plugin.json",
       "integrity": {
-        "sha256": "05cf7f26a2bd77657774d4571395fe22b994a83a8d994b3cb67bfe462466a2fd"
+        "sha256": "6a05bc8d80fb84455527f676f05b3c6bc66afdda01fc72483266fded59881548"
       },
       "status": "active"
     },
@@ -738,7 +727,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/eporner/plugin.json",
       "integrity": {
-        "sha256": "96a7ac3d0617edc5b7eff28b78acfdeb0e2e3b787c8d985cc98da0ab060e9e2d"
+        "sha256": "007064785c0dcd89f1d6ca32d418b047fea2f2adb96112502ce38a99626abb0d"
       },
       "status": "active"
     },
@@ -749,7 +738,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/drtuber/plugin.json",
       "integrity": {
-        "sha256": "60afd428685e479d62c2ced2ecec8496450cbf441443df4b5e2666467c19135b"
+        "sha256": "2fc9f0be40e7ca340f2b04181f8d4b7eb8c84130baf31c50b66019ff82ba3a88"
       },
       "status": "active"
     },
@@ -760,7 +749,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/nuvid/plugin.json",
       "integrity": {
-        "sha256": "726481dce1a0d184d79dc3c7cf5485d6eaa567ef6a974a8797ec2d121e03736a"
+        "sha256": "21d2e150d237f3ff544ac611e6f1cbb68d1fceac9dde26c6a8272032a49a6473"
       },
       "status": "active"
     },
@@ -771,7 +760,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/pornone/plugin.json",
       "integrity": {
-        "sha256": "fdef9dbf007a92d05945421d92b533d607c77ecc2f9b66f374bf865bd3e59cfa"
+        "sha256": "5b8f224d082ef6a5767f5685b8fe68d15d54e7d92d7cde59d29ce3e05bd48aa2"
       },
       "status": "active"
     },
@@ -782,7 +771,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/definebabe/plugin.json",
       "integrity": {
-        "sha256": "1a8dd2634482bf94a5ba70e28834042ce761410c23bc77946b9f20275436232f"
+        "sha256": "8721ccd49d1081c51faf8117684362d8f520eee3e1efdbfebbfb249f000a7f13"
       },
       "status": "active"
     },
@@ -793,7 +782,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/three_movs/plugin.json",
       "integrity": {
-        "sha256": "e0851a06af5df07d91fb8d6b68983d112c358736851185305f300f00226529d6"
+        "sha256": "91c12c15bf84698fdf97e44def6c62de8bd71e58dbc77c74924ec796cebe2e33"
       },
       "status": "active"
     },
@@ -804,7 +793,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/txxx/plugin.json",
       "integrity": {
-        "sha256": "c6768a62139ffde23c7d9139d8b4859c56dbcb87b76e972fac102a708c143243"
+        "sha256": "402a36e5472e516b50407e8b84eb114df920777b05f53cafa39ce0513b6a4514"
       },
       "status": "active"
     },
@@ -815,7 +804,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/upornia/plugin.json",
       "integrity": {
-        "sha256": "2964ef1158ebb31174ef22272f55c0a04a434ad9acce8c5293b25e26f7b8108d"
+        "sha256": "877cc07e628a4091118b0742590caa0540248d60604b1f40804d2dcafcaeffe3"
       },
       "status": "active"
     },
@@ -826,18 +815,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/hdzog/plugin.json",
       "integrity": {
-        "sha256": "c6b8f56eef814038321b894673f2fdceec121b1620eed81f3e3d7a64a5949389"
-      },
-      "status": "active"
-    },
-    {
-      "id": "org.thedesitadka.provider.movienerds",
-      "type": "provider",
-      "version": "1.0.0",
-      "spec_compatibility": "^1.0.0",
-      "manifest_path": "providers/movienerds/plugin.json",
-      "integrity": {
-        "sha256": "4975127dca8e17419004bd19fe95740445d2a0d8f9befb6080e12946997a5c42"
+        "sha256": "082757390457beefac59dac89a30a140fe4d8ca03f3d3e5b1bcb805026b90f31"
       },
       "status": "active"
     },
@@ -848,7 +826,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/masahub/plugin.json",
       "integrity": {
-        "sha256": "db1c168b5db9c1a997a73e75e38437807a73986ac168ce4096c7d441686be9fe"
+        "sha256": "c9dd110f8a2780b814ce429d9585021bb4a494bc5455390b288d286e37aac7c3"
       },
       "status": "active"
     },
@@ -859,7 +837,7 @@
       "spec_compatibility": "^1.0.0",
       "manifest_path": "providers/livecamrips/plugin.json",
       "integrity": {
-        "sha256": "11ea6dc2cccd7e488b7185e3705e5c51c19c7ec3a5ab8965c4731b8981cfc29a"
+        "sha256": "a02f849e3ebd3f44fa0be2de1c2252e0208a32a2c6f22edcfc6c137744f57367"
       },
       "status": "active"
     },

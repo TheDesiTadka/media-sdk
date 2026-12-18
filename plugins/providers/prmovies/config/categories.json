@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "endpoint": "/account/",
+  "endpoint": "/genre/bollywood/",
   "static_categories": [],
   "response_mapping": {
     "items": "a",

@@ -1,8 +1,0 @@
-{
-  "mode": "page_number",
-  "start_page": 1,
-  "page_size": 20,
-  "page_param": "page",
-  "cursor_path": null,
-  "supports_infinite_scroll": false
-}

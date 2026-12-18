@@ -49,6 +49,8 @@
   "metadata": {
     "original_provider_id": "fsiblogxx",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L247-L286"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L247-L286",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

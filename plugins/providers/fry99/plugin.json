@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "fry99",
     "family_id": "fry99_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L373-L414"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L373-L414",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

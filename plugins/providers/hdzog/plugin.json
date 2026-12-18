@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "hdzog",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3135-L3176"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3135-L3176",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

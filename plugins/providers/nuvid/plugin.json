@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "nuvid",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2877-L2918"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2877-L2918",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "kamababa1",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L161-L202"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L161-L202",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

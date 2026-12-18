@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "desimaals",
     "family_id": "direct_cdn_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1332-L1372"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1332-L1372",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

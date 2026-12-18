@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "bmaal",
     "family_id": "web_series_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1162-L1204"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1162-L1204",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

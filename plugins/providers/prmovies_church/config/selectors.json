@@ -1,8 +1,0 @@
-{
-  "item": ".ml-item, div.ml-item",
-  "title": ".mli-info h2, h2, a[oldtitle], img[alt]",
-  "thumbnail": "img.mli-thumb, img",
-  "thumbnail_attr": "data-original, src",
-  "detail_url": "a.ml-mask, a",
-  "duration": ".mli-quality"
-}

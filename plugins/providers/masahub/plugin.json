@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "masahub",
     "family_id": "desi_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3264-L3306"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3264-L3306",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

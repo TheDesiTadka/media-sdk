@@ -1,9 +1,0 @@
-{
-  "adapter": "html_selector",
-  "family_id": "cinema_movies_family",
-  "capabilities": [
-    "download",
-    "search"
-  ],
-  "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2277-L2318"
-}

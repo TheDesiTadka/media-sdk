@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "pornhub",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2320-L2361"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2320-L2361",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "upornia",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3092-L3133"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3092-L3133",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

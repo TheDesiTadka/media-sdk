@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "hello",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1503-L1544"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1503-L1544",
+    "section": "ebox",
+    "ums_category_id": "english_panu"
   }
 }

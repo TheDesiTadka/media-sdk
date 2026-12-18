@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "desitales2",
     "family_id": "kvs_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L847-L888",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

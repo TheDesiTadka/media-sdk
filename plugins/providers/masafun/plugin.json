@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "masafun",
     "family_id": "masa_network_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L675-L716"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L675-L716",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

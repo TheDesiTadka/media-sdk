@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "sxyprn",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2062-L2103"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2062-L2103",
+    "section": "ebox",
+    "ums_category_id": "english_panu"
   }
 }

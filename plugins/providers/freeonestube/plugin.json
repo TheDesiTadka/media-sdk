@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "freeonestube",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2535-L2576"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2535-L2576",
+    "section": "tubebox",
+    "ums_category_id": "tube_site"
   }
 }

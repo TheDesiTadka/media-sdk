@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "webxseries",
     "family_id": "webxseries_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L459-L501"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L459-L501",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

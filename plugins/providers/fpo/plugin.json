@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "fpo",
     "family_id": "clean_tube_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1460-L1501"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1460-L1501",
+    "section": "ebox",
+    "ums_category_id": "english_panu"
   }
 }

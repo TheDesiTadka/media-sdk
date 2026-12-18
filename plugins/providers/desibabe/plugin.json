@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "desibabe",
     "family_id": "direct_cdn_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1248-L1288"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1248-L1288",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }

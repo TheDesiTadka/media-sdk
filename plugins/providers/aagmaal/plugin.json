@@ -51,6 +51,8 @@
   "metadata": {
     "original_provider_id": "aagmaal",
     "family_id": "aagmaal_date_family",
-    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L329-L371"
+    "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L329-L371",
+    "section": "dbox",
+    "ums_category_id": "desi_panu"
   }
 }
