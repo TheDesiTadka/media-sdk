@@ -1,6 +1,6 @@
 {
-  "enabled": false,
-  "endpoint": "/categories/",
+  "enabled": true,
+  "endpoint": "/",
   "static_categories": [],
   "response_mapping": {
     "items": "a",
