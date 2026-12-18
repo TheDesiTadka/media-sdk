@@ -53,6 +53,23 @@
     "family_id": "desi_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L3308-L3350",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/model/492550/V_Hot_Shila",
+      "search": "/search/{query}",
+      "page": "/model/492550/V_Hot_Shila/{page}",
+      "categories": "/models"
+    },
+    "regex_rules": {
+      "pagination_mode": "slash_page"
+    }
   }
 }

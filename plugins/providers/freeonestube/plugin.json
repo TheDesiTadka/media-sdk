@@ -53,6 +53,20 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2535-L2576",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/",
+      "search": "/search?q={query}",
+      "page": "/page/{page}/",
+      "categories": "/categories"
+    }
   }
 }

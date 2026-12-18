@@ -53,6 +53,24 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2363-L2404",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/newest",
+      "search": "/search/{query}",
+      "page": "/newest/{page}",
+      "categories": "/categories"
+    },
+    "regex_rules": {
+      "player_extractor": "xhamster",
+      "age_cookie": "age_verified=1"
+    }
   }
 }

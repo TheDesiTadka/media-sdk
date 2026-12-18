@@ -53,6 +53,25 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2707-L2746",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "json_api",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "https://store.externulls.com/tag/videos/index?limit=48&offset=0",
+      "search": "https://store.externulls.com/tag/videos/{query}?limit=48&offset=0",
+      "page": "https://store.externulls.com/tag/videos/index?limit=48&offset=0",
+      "categories": "/https://store.externulls.com/tag/recommends?type=other&slug=index"
+    },
+    "regex_rules": {
+      "pagination_mode": "offset_48",
+      "category_url_template": "https://store.externulls.com/tag/videos/{slug}?limit=48&offset=0",
+      "stream_resolver": "beeg_play_url"
+    }
   }
 }

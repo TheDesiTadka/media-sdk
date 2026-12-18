@@ -53,6 +53,24 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2406-L2447",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/",
+      "search": "/?search={query}",
+      "page": "/?page={page}",
+      "categories": "/categories"
+    },
+    "regex_rules": {
+      "player_extractor": "aylo",
+      "age_cookie": "age_verified=1; age_verified2=1; yp_verified=1; accessAgeDisclaimerPH=1; platform=pc"
+    }
   }
 }

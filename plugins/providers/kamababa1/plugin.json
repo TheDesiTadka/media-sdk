@@ -53,6 +53,21 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L161-L202",
     "section": "dbox",
-    "ums_category_id": "desi_panu"
+    "ums_category_id": "desi_panu",
+    "adapter": "html_selector",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "regions": [
+      "IN"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/",
+      "search": "/?s={query}",
+      "page": "/page/{page}/",
+      "categories": "/categories/"
+    }
   }
 }

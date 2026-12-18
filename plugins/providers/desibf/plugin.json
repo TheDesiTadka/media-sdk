@@ -53,6 +53,20 @@
     "family_id": "direct_cdn_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L503-L544",
     "section": "dbox",
-    "ums_category_id": "desi_panu"
+    "ums_category_id": "desi_panu",
+    "adapter": "html_selector",
+    "languages": [
+      "hi"
+    ],
+    "regions": [
+      "IN"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/",
+      "search": "/?s={query}",
+      "page": "/page/{page}/",
+      "categories": null
+    }
   }
 }

@@ -53,6 +53,24 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2320-L2361",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/video?o=mr",
+      "search": "/video/search?search={query}",
+      "page": "/video?o=mr&page={page}",
+      "categories": "/categories"
+    },
+    "regex_rules": {
+      "player_extractor": "aylo",
+      "age_cookie": "age_verified=1; age_verified2=1; yp_verified=1; accessAgeDisclaimerPH=1; platform=pc"
+    }
   }
 }

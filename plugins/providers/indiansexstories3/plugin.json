@@ -53,6 +53,21 @@
     "family_id": "kvs_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L890-L932",
     "section": "dbox",
-    "ums_category_id": "desi_panu"
+    "ums_category_id": "desi_panu",
+    "adapter": "html_selector",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "regions": [
+      "IN"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/videos/latest-updates/",
+      "search": "/videos/search/?q={query}",
+      "page": "/videos/latest-updates/{page}/",
+      "categories": "/videos/categories/"
+    }
   }
 }

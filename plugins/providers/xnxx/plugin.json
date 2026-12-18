@@ -53,6 +53,20 @@
     "family_id": "xvideos_network_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1019-L1061",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/todays-selection",
+      "search": "/search/{query}/",
+      "page": "/todays-selection/{page}",
+      "categories": "/tags"
+    }
   }
 }

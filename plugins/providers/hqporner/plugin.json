@@ -53,6 +53,23 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1546-L1587",
     "section": "ebox",
-    "ums_category_id": "english_panu"
+    "ums_category_id": "english_panu",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": true,
+    "navigation": {
+      "home": "/",
+      "search": "/?q={query}",
+      "page": "/hdporn/{page}",
+      "categories": "/categories"
+    },
+    "regex_rules": {
+      "pagination_mode": "query_p"
+    }
   }
 }

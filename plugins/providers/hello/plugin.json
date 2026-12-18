@@ -53,6 +53,20 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L1503-L1544",
     "section": "ebox",
-    "ums_category_id": "english_panu"
+    "ums_category_id": "english_panu",
+    "adapter": "html_selector",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/trending/",
+      "search": "/search?q={query}",
+      "page": "/trending/{page}/",
+      "categories": "/categories/"
+    }
   }
 }

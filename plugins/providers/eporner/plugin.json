@@ -53,6 +53,20 @@
     "family_id": "clean_tube_family",
     "provenance": "Mobile/app/src/main/java/com/thedesitadka/app/AppContainer.kt#L2791-L2832",
     "section": "tubebox",
-    "ums_category_id": "tube_site"
+    "ums_category_id": "tube_site",
+    "adapter": "json_api",
+    "languages": [
+      "en"
+    ],
+    "regions": [
+      "GLOBAL"
+    ],
+    "requires_referer": false,
+    "navigation": {
+      "home": "/api/v2/video/search/?query=&per_page=30&page=1&thumbsize=big&order=top-weekly&format=json",
+      "search": "/api/v2/video/search/?query={query}&per_page=30&page={page}&thumbsize=big&format=json",
+      "page": "/api/v2/video/search/?query=&per_page=30&page={page}&thumbsize=big&order=top-weekly&format=json",
+      "categories": "/cats/"
+    }
   }
 }
