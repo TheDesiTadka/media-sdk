@@ -11,7 +11,8 @@
   ],
   "capabilities": [
     "download",
-    "search"
+    "search",
+    "categories"
   ],
   "request_policy": {
     "timeout_ms": 15000,

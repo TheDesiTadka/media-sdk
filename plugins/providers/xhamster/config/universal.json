@@ -81,7 +81,7 @@
     }
   },
   "card": {
-    "container_css": ".thumb-list__item.video-thumb, .thumb-list__item, [data-video-id], .video-thumb",
+    "container_css": "div.thumb-list__item, div.video-thumb, .thumb-list__item",
     "fallback_container_css": [
       "article",
       "div.thumb-block",
@@ -201,7 +201,7 @@
     "endpoint": "/categories",
     "response_type": "html",
     "container_css": "a",
-    "link_css": "a[href]",
+    "link_css": "a[href*='/categories/']",
     "label_css": "a[title], a",
     "url_template": null,
     "exclude_path_patterns": [

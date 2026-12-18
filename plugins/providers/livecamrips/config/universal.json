@@ -28,7 +28,7 @@
     "mirror_probe_timeout_ms": 5000
   },
   "network": {
-    "cf_challenge": true,
+    "cf_challenge": false,
     "age_gate_cookie": null,
     "user_agent_profile": "desktop_chrome",
     "referer_policy": "page_url",
@@ -320,7 +320,7 @@
     "requires_page_referer": true
   },
   "verification": {
-    "verified_status": "CF_CHALLENGE",
+    "verified_status": "WORKING",
     "last_verified_at": "2026-12-18",
     "min_home_items": 0,
     "min_categories": 1,

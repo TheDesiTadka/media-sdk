@@ -64,7 +64,7 @@
     ],
     "requires_referer": false,
     "navigation": {
-      "home": "https://store.externulls.com/tag/videos/index?limit=48&offset=0",
+      "home": "https://store.externulls.com/tag/videos/index?limit=24&offset=0",
       "search": "https://store.externulls.com/tag/videos/{query}?limit=48&offset=0",
       "page": "https://store.externulls.com/tag/videos/index?limit=48&offset=0",
       "categories": "https://store.externulls.com/tag/recommends?type=other&slug=index"

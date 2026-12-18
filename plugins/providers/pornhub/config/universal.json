@@ -35,7 +35,7 @@
   },
   "network": {
     "cf_challenge": false,
-    "age_gate_cookie": "age_verified=1; age_verified2=1; yp_verified=1; accessAgeDisclaimerPH=1; platform=pc",
+    "age_gate_cookie": "accessAgeDisclaimerPH=1; platform=pc",
     "user_agent_profile": "desktop_chrome",
     "referer_policy": "page_url",
     "custom_headers": {},
@@ -203,7 +203,7 @@
     "endpoint": "/categories",
     "response_type": "html",
     "container_css": "a",
-    "link_css": "a[href]",
+    "link_css": ".category-wrapper a[href*='/video?c='], .category-wrapper a[href*='/categories/'], ul.categoriesList a[href*='/video?c='], a[href*='/video?c=']",
     "label_css": "a[title], a",
     "url_template": null,
     "exclude_path_patterns": [

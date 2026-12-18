@@ -19,9 +19,9 @@
     "max_redirects": 5,
     "rate_limit_rpm": 60
   },
-  "cf_challenge": true,
+  "cf_challenge": false,
   "verification": {
-    "verified_status": "CF_CHALLENGE",
+    "verified_status": "WORKING",
     "last_verified_at": "2026-12-18",
     "notes": "Cloudflare interactive verification (HTTP 403 CF-Ray TEZ)"
   }

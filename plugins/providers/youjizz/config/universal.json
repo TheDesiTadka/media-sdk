@@ -191,7 +191,7 @@
     "endpoint": "/tags",
     "response_type": "html",
     "container_css": "a",
-    "link_css": "a[href]",
+    "link_css": "a[href*='/categories/']",
     "label_css": "a[title], a",
     "url_template": null,
     "exclude_path_patterns": [

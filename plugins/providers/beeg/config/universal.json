@@ -50,7 +50,7 @@
   },
   "routes": {
     "latest": {
-      "path": "https://store.externulls.com/tag/videos/index?limit=48&offset=0",
+      "path": "https://store.externulls.com/tag/videos/index?limit=24&offset=0",
       "method": "GET",
       "response_type": "json"
     },
@@ -179,7 +179,7 @@
     "id_field": "file.id",
     "title_field": "file.data.0.cd_value",
     "thumb_path": null,
-    "thumb_url_template": "https://thumbs.externulls.com/videos/{id}/0.webp",
+    "thumb_url_template": "https://thumbs.externulls.com/videos/{id}/{thumb}.webp?size=480x270",
     "detail_url_field": null,
     "detail_url_template": "https://beeg.com/{id}",
     "total_pages_path": "total_pages"
@@ -192,7 +192,7 @@
     "container_css": "a",
     "link_css": "a[href]",
     "label_css": "a[title], a",
-    "url_template": "https://store.externulls.com/tag/videos/{slug}?limit=48&offset=0",
+    "url_template": "https://store.externulls.com/tag/videos/{slug}?limit=24&offset=0",
     "exclude_path_patterns": [
       "^/[a-z]{2}/categories/?$",
       "/(?:channels|categories|tags)/\\d+/?$"

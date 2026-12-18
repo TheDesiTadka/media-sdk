@@ -3,7 +3,7 @@
   "endpoint": "/categories",
   "static_categories": [],
   "response_mapping": {
-    "items": "a",
+    "items": ".category-wrapper a[href*='/video?c='], .category-wrapper a[href*='/categories/'], ul.categoriesList a[href*='/video?c='], a[href*='/video?c=']",
     "id": "@href",
     "name": "text",
     "url": "@href"

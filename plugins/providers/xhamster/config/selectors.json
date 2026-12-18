@@ -1,5 +1,5 @@
 {
-  "item": ".thumb-list__item.video-thumb, .thumb-list__item, [data-video-id], .video-thumb",
+  "item": "div.thumb-list__item, div.video-thumb, .thumb-list__item, [data-video-id]",
   "title": "a[data-video-title], a.video-thumb__image-container[aria-label], .video-thumb-info__name, a[title], .thumb-image-container__image[alt]",
   "thumbnail": "img.thumb-image-container__image, img[data-src], img[src]",
   "thumbnail_attr": "data-src, src",
