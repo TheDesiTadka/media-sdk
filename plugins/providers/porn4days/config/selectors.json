@@ -1,7 +1,7 @@
 {
-  "item": "article, div.item, div.post",
-  "title": "h2 a, .title, a",
-  "thumbnail": "img",
-  "thumbnail_attr": "src",
+  "item": ".video-card, article, div.item, div.post",
+  "title": ".card-title, h2 a, .title, a[title], a",
+  "thumbnail": "img.card-img-top, img",
+  "thumbnail_attr": "data-src, src",
   "detail_url": "a"
 }
