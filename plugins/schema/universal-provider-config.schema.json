@@ -201,6 +201,9 @@
         "expect_playable_stream": { "type": "boolean" },
         "notes": { "type": "string" }
       }
+    },
+    "navigation": {
+      "$ref": "navigation-tree.schema.json"
     }
   }
 }

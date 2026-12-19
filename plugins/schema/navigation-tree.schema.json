@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheDesiTadka/media-sdk/main/plugins/schema/navigation-tree.schema.json",
+  "title": "Recursive Navigation Tree v1.0.0",
+  "description": "Data-driven recursive navigation schema supporting arbitrary nested directories, custom routes, content feeds, detail pages, independent pagination, and route-specific selectors.",
+  "type": "array",
+  "items": { "$ref": "#/$defs/navigationNode" },
+  "$defs": {
+    "paginationRule": {
+      "type": "object",
+      "required": ["mode"],
+      "additionalProperties": true,
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["path_page", "query_param", "query_page", "offset_48", "slash_page", "cursor", "suffix_html", "none"]
+        },
+        "template": { "type": ["string", "null"] },
+        "start_page": { "type": "integer", "minimum": 0 },
+        "page_size": { "type": "integer", "minimum": 1 },
+        "max_pages": { "type": "integer", "minimum": 1 },
+        "next_link_css": { "type": ["string", "null"] },
+        "stop_on_duplicate_page": { "type": "boolean" }
+      }
+    },
+    "childRouteSpec": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "node_type": {
+          "type": "string",
+          "enum": ["content_feed", "directory", "nested_directory", "detail"]
+        },
+        "url_template": { "type": "string" },
+        "card_selector": { "type": ["string", "null"] },
+        "link_selector": { "type": ["string", "null"] },
+        "pagination": { "$ref": "#/$defs/paginationRule" },
+        "description": { "type": "string" }
+      }
+    },
+    "nodeVerification": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["VERIFIED", "PARTIAL", "FAILED", "CF_CHALLENGE", "UNAVAILABLE", "UNVERIFIED", "AMBIGUOUS"]
+        },
+        "http_status": { "type": ["integer", "null"] },
+        "item_count": { "type": ["integer", "null"] },
+        "children_count": { "type": ["integer", "null"] },
+        "checked_at": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "navigationNode": {
+      "type": "object",
+      "required": ["id", "label", "node_type"],
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "label": { "type": "string", "minLength": 1 },
+        "node_type": {
+          "type": "string",
+          "enum": ["content_feed", "directory", "nested_directory", "detail", "search", "external"]
+        },
+        "role": {
+          "type": "string",
+          "enum": ["home", "content", "category", "custom", "directory", "child", "search", "sort", "filter"]
+        },
+        "path": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] },
+        "url_template": { "type": ["string", "null"] },
+        "card_selector": { "type": ["string", "null"] },
+        "link_selector": { "type": ["string", "null"] },
+        "pagination": { "$ref": "#/$defs/paginationRule" },
+        "child_route": { "$ref": "#/$defs/childRouteSpec" },
+        "children": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/navigationNode" }
+        },
+        "verification": { "$ref": "#/$defs/nodeVerification" }
+      }
+    }
+  }
+}
