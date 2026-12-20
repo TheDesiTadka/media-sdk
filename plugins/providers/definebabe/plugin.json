@@ -68,6 +68,9 @@
       "search": "/videos/?s={query}",
       "page": "/videos/?page={page}",
       "categories": "/categories/"
+    },
+    "regex_rules": {
+      "player_extractor": "playerjs_bracket"
     }
   }
 }

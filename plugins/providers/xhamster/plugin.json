@@ -77,7 +77,8 @@
       "stream_headers": {
         "Referer": "https://xhamster.com/",
         "Origin": "https://xhamster.com"
-      }
+      },
+      "listing_extractor": "window_initials_json"
     }
   }
 }

@@ -1,7 +1,128 @@
 {
   "enabled": true,
   "endpoint": "/categories",
-  "static_categories": [],
+  "static_categories": [
+    {
+      "id": "amateur",
+      "name": "Amateur",
+      "url": "/categories/amateur"
+    },
+    {
+      "id": "anal",
+      "name": "Anal",
+      "url": "/categories/anal"
+    },
+    {
+      "id": "asian",
+      "name": "Asian",
+      "url": "/categories/asian"
+    },
+    {
+      "id": "babe",
+      "name": "Babe",
+      "url": "/categories/babe"
+    },
+    {
+      "id": "big-ass",
+      "name": "Big Ass",
+      "url": "/categories/big-ass"
+    },
+    {
+      "id": "big-tits",
+      "name": "Big Tits",
+      "url": "/categories/big-tits"
+    },
+    {
+      "id": "blonde",
+      "name": "Blonde",
+      "url": "/categories/blonde"
+    },
+    {
+      "id": "blowjob",
+      "name": "Blowjob",
+      "url": "/categories/blowjob"
+    },
+    {
+      "id": "brunette",
+      "name": "Brunette",
+      "url": "/categories/brunette"
+    },
+    {
+      "id": "creampie",
+      "name": "Creampie",
+      "url": "/categories/creampie"
+    },
+    {
+      "id": "cumshot",
+      "name": "Cumshot",
+      "url": "/categories/cumshot"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "url": "/categories/ebony"
+    },
+    {
+      "id": "hardcore",
+      "name": "Hardcore",
+      "url": "/categories/hardcore"
+    },
+    {
+      "id": "hd",
+      "name": "Hd",
+      "url": "/categories/hd"
+    },
+    {
+      "id": "indian",
+      "name": "Indian",
+      "url": "/categories/indian"
+    },
+    {
+      "id": "interracial",
+      "name": "Interracial",
+      "url": "/categories/interracial"
+    },
+    {
+      "id": "latina",
+      "name": "Latina",
+      "url": "/categories/latina"
+    },
+    {
+      "id": "lesbian",
+      "name": "Lesbian",
+      "url": "/categories/lesbian"
+    },
+    {
+      "id": "mature",
+      "name": "Mature",
+      "url": "/categories/mature"
+    },
+    {
+      "id": "milf",
+      "name": "Milf",
+      "url": "/categories/milf"
+    },
+    {
+      "id": "pov",
+      "name": "Pov",
+      "url": "/categories/pov"
+    },
+    {
+      "id": "redhead",
+      "name": "Redhead",
+      "url": "/categories/redhead"
+    },
+    {
+      "id": "teen",
+      "name": "Teen",
+      "url": "/categories/teen"
+    },
+    {
+      "id": "threesome",
+      "name": "Threesome",
+      "url": "/categories/threesome"
+    }
+  ],
   "response_mapping": {
     "items": "a",
     "id": "@href",

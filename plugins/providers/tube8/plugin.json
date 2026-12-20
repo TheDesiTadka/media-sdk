@@ -68,6 +68,10 @@
       "search": "/searches.html?q={query}",
       "page": "/newest/page/{page}/",
       "categories": "/categories.html"
+    },
+    "regex_rules": {
+      "player_extractor": "aylo",
+      "age_cookie": "age_verified=1"
     }
   }
 }
