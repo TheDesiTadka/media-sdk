@@ -72,7 +72,7 @@
     "regex_rules": {
       "player_extractor": "json_script_regex",
       "age_cookie": "age_verified=1",
-      "script_block_regex": "window\\.initials\\s*=\\s*(\\{.+?\\});\\s*</script>",
+      "script_block_regex": "\"xplayerSettings\"\\s*:\\s*(\\{.*?\\})\\s*,\\s*\"[a-zA-Z]",
       "quality_url_regex": "\"(\\d+p)\"\\s*:\\s*\"([^\"]+\\.mp4[^\"]*)\"",
       "stream_headers": {
         "Referer": "https://xhamster.com/",

@@ -19,5 +19,6 @@
     "max_response_bytes": 5242880,
     "max_redirects": 5,
     "rate_limit_rpm": 60
-  }
+  },
+  "cf_challenge": false
 }
