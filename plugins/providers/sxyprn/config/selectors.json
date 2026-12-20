@@ -1,7 +1,7 @@
 {
-  "item": "article, div.item, div.post",
+  "item": "div.post_el_small, div.post_el, div.item, article",
   "title": "h2 a, .title, a",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
-  "detail_url": "a"
+  "thumbnail_attr": "data-src, data-original, src",
+  "detail_url": "a.js-pop, a[href*='/post/'], a"
 }

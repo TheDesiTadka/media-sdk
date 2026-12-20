@@ -1,7 +1,7 @@
 {
-  "item": "article, div.item, div.post",
+  "item": "article.pinbox, article",
   "title": "h2 a, .title, a",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
-  "detail_url": "a"
+  "thumbnail_attr": "data-src, data-lazy-src, src",
+  "detail_url": "a[href], a"
 }

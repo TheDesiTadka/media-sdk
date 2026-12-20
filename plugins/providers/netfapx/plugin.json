@@ -67,6 +67,15 @@
       "search": "/?s={query}",
       "page": "/page/{page}/",
       "categories": "/categories/"
+    },
+    "regex_rules": {
+      "stream_resolver": "wp_admin_ajax_post",
+      "ajax_endpoint": "/wp-admin/admin-ajax.php",
+      "ajax_id_param": "idpost",
+      "ajax_actions": [
+        "get_video_url",
+        "get_download_url"
+      ]
     }
   }
 }

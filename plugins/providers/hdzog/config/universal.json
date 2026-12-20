@@ -305,7 +305,8 @@
     "stream_headers": {
       "Referer": "https://hdzog.com/"
     },
-    "requires_page_referer": true
+    "requires_page_referer": true,
+    "stream_resolver": "avs_videofile_base164"
   },
   "verification": {
     "verified_status": "PARTIAL",

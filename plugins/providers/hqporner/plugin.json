@@ -66,7 +66,8 @@
       "home": "/",
       "search": "/?q={query}",
       "page": "/hdporn/{page}",
-      "categories": "/categories"
+      "categories": "/categories",
+      "categoryPage": "/{page}"
     },
     "regex_rules": {
       "pagination_mode": "query_p"

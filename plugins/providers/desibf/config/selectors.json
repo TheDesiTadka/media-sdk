@@ -1,8 +1,8 @@
 {
-  "item": "article, div.item, div.post",
+  "item": "article.thumb-block, article.loop-video, article.post, article",
   "title": "h2.entry-title a, h2 a, a[title]",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
+  "thumbnail_attr": "data-src, data-original, src",
   "detail_url": "h2.entry-title a, h2 a, a",
   "duration": ".duration"
 }

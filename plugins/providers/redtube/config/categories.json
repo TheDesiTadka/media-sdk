@@ -3,7 +3,7 @@
   "endpoint": "/categories",
   "static_categories": [],
   "response_mapping": {
-    "items": ".category_item a[href*='/redtube/'], a.category_link[href*='/redtube/']",
+    "items": ".category_item_info a[href*='/redtube/'], .category_item a[href*='/redtube/'], a[href*='/redtube/']",
     "id": "@href",
     "name": "text",
     "url": "@href"

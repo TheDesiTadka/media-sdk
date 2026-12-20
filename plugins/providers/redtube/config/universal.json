@@ -189,7 +189,7 @@
     "endpoint": "/categories",
     "response_type": "html",
     "container_css": "a",
-    "link_css": ".category_item a[href*='/redtube/'], a.category_link[href*='/redtube/']",
+    "link_css": ".category_item_info a[href*='/redtube/'], .category_item a[href*='/redtube/'], a[href*='/redtube/']",
     "label_css": "a[title], a",
     "url_template": null,
     "exclude_path_patterns": [

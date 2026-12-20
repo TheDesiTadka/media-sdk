@@ -1,8 +1,16 @@
 {
-  "item": ".cell.video, article.loop-video, article",
+  "item": "div.videos .cell.video, article.loop-video",
   "title": "a[title], .video-title, h2 a, img[alt]",
   "thumbnail": "img[src], img[data-src], img.thumb, img",
   "thumbnail_attr": "data-src, src",
   "detail_url": "a[href*='/video/'], a",
-  "duration": "span.duration, .badge-duration, span.time, .video-duration, .duration"
+  "duration": "span.duration, .badge-duration, span.time, .video-duration, .duration",
+  "exclude": [
+    "nav",
+    ".videos-menu",
+    ".mega-menu",
+    ".nav-item",
+    ".page-item",
+    ".menu-item"
+  ]
 }

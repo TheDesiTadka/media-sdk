@@ -67,6 +67,9 @@
       "search": "/?s={query}",
       "page": "/orgasm/{page}",
       "categories": "/popular/top-pop.html"
+    },
+    "regex_rules": {
+      "pagination_mode": "offset_30"
     }
   }
 }

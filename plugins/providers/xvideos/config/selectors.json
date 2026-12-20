@@ -1,5 +1,5 @@
 {
-  "item": "div.thumb-block[id^='video_']",
+  "item": "div.thumb-block[data-id], div.thumb-block[id^='video_'], div.thumb-block",
   "title": ".thumb-under p a[title], .thumb-under a[title], p.title a, a[title]",
   "thumbnail": "img.thumb, img[data-src], img",
   "thumbnail_attr": "data-src, src",

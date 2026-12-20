@@ -83,7 +83,7 @@
     }
   },
   "card": {
-    "container_css": "div.thumb-block[id^='video_']",
+    "container_css": "div.thumb-block[data-id], div.thumb-block[id^='video_'], div.thumb-block",
     "fallback_container_css": [
       "article",
       "div.thumb-block",

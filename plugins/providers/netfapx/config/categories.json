@@ -3,7 +3,7 @@
   "endpoint": "/categories/",
   "static_categories": [],
   "response_mapping": {
-    "items": "a",
+    "items": "a[href*='/tag/'], a[href*='/category/']",
     "id": "@href",
     "name": "text",
     "url": "@href"

@@ -67,6 +67,10 @@
       "search": "/?s={query}",
       "page": "/premium-porn-hd/page-{page}",
       "categories": "/tag/asian"
+    },
+    "regex_rules": {
+      "pagination_mode": "page_dash",
+      "stream_resolver": "md5_ajax_sources"
     }
   }
 }

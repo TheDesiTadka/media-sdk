@@ -181,7 +181,7 @@
     "thumb_path": null,
     "thumb_url_template": "https://thumbs.externulls.com/videos/{id}/{thumb}.webp?size=480x270",
     "detail_url_field": null,
-    "detail_url_template": "https://beeg.com/{id}",
+    "detail_url_template": "https://store.externulls.com/facts/file/{id}",
     "total_pages_path": "total_pages"
   },
   "categories": {

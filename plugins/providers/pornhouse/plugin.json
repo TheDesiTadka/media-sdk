@@ -67,6 +67,10 @@
       "search": "/?s={query}",
       "page": "/porn-hd-free-full-1080p/page-{page}",
       "categories": "/tag/asian"
+    },
+    "regex_rules": {
+      "pagination_mode": "page_dash",
+      "stream_resolver": "md5_ajax_sources"
     }
   }
 }

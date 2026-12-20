@@ -3,7 +3,7 @@
   "endpoint": "/categories/free-brazz-premium-full-new-2026/",
   "static_categories": [],
   "response_mapping": {
-    "items": "a",
+    "items": "a[href*='/videos/'], a[href*='/category/'], a",
     "id": "@href",
     "name": "text",
     "url": "@href"

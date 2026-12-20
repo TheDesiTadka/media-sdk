@@ -1,7 +1,7 @@
 {
-  "item": "article, div.item, div.post",
-  "title": "h2 a, .title, a",
+  "item": "div.item, div.thumb, article",
+  "title": "a[title], strong.title, .title, img[alt], a",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
-  "detail_url": "a"
+  "thumbnail_attr": "data-original, data-src, src",
+  "detail_url": "a[href*='/videos/'], a.th, a"
 }

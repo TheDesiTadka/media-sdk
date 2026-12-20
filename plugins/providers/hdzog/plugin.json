@@ -70,7 +70,8 @@
       "categories": "/api/json/categories/86400/str.all.en.json"
     },
     "regex_rules": {
-      "category_url_template": "/api/json/videos2/86400/str/latest-updates/60/categories.{slug}.1.all...json"
+      "category_url_template": "/api/json/videos2/86400/str/latest-updates/60/categories.{slug}.1.all...json",
+      "stream_resolver": "avs_videofile_base164"
     }
   }
 }

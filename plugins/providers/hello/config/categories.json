@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "endpoint": "/channels/",
+  "endpoint": "/categories/",
   "static_categories": [],
   "response_mapping": {
-    "items": "a",
+    "items": "a.item[href*='/categories/'], a[href*='/channels/']",
     "id": "@href",
     "name": "text",
     "url": "@href"

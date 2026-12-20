@@ -1,8 +1,8 @@
 {
-  "item": "article, div.item, div.post",
-  "title": "h2.entry-title a, h2 a, a[title]",
+  "item": "article.thumb-block, article.post, article",
+  "title": "header.entry-header span, h2 a, a[title], img[alt], a",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
-  "detail_url": "h2.entry-title a, h2 a, a",
+  "thumbnail_attr": "data-src, data-original, src",
+  "detail_url": "a[href], a",
   "duration": ".duration"
 }

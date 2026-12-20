@@ -2,7 +2,7 @@
   "item": "a[href*='/post/']",
   "title": "a[title], h2, .title, img[alt]",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
+  "thumbnail_attr": "src, srcset, data-src",
   "detail_url": "a[href*='/post/'], a",
   "duration": ".duration"
 }

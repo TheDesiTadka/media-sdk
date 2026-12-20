@@ -1,8 +1,8 @@
 {
-  "item": "article, div.item, div.post",
-  "title": "h2.entry-title a, h2 a, a[title]",
-  "thumbnail": "video[poster], img",
-  "thumbnail_attr": "poster",
-  "detail_url": "h2.entry-title a, h2 a, a",
+  "item": "article.thumb-block, article.post, article",
+  "title": "header.entry-header span, h2.entry-title a, a[title], img[alt], a",
+  "thumbnail": "video.wpst-trailer, video[poster], img",
+  "thumbnail_attr": "poster, data-src, data-original, src",
+  "detail_url": "a[href*='/'], a",
   "duration": ".duration"
 }

@@ -1,7 +1,7 @@
 {
-  "item": "article, div.item, div.post",
-  "title": "h2 a, .title, a",
+  "item": "section.box.feature, article.box",
+  "title": "h3 a, a.click-trigger, img[alt]",
   "thumbnail": "img",
-  "thumbnail_attr": "src",
-  "detail_url": "a"
+  "thumbnail_attr": "src, data-src",
+  "detail_url": "a[href*='/hdporn/'], h3 a, a"
 }

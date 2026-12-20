@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "endpoint": "/",
+  "endpoint": "/categories/",
   "static_categories": [],
   "response_mapping": {
-    "items": "a",
+    "items": "a[href*='/sites/'], a[href*='/models/']",
     "id": "@href",
     "name": "text",
     "url": "@href"

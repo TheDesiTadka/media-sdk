@@ -67,6 +67,9 @@
       "search": "/search/{query}",
       "page": "/newest/page{page}/",
       "categories": "/paysitelist"
+    },
+    "regex_rules": {
+      "pagination_mode": "page_compact"
     }
   }
 }
